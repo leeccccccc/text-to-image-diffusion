@@ -1,6 +1,11 @@
 # text-to-image-diffusion
 
-IE 7615 Deep Learning for AI — Generative Project.
+IE 7615 Deep Learning for AI — Generative Project (Group 5).
+
+| Milestone | Status | Notebook |
+|---|---|---|
+| 1 — Dataset & image → embedding pipeline | done | [`01_baseline_pipeline.ipynb`](notebooks/01_baseline_pipeline.ipynb) |
+| 2 — CLIP + GPT-2 integration, baseline captions, decoding strategies | done | [`02_clip_gpt2_captioning.ipynb`](notebooks/02_clip_gpt2_captioning.ipynb) |
 
 ## Milestone 1 — Baseline image → embedding pipeline
 

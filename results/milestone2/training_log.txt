@@ -1,0 +1,48 @@
+device       : cuda (NVIDIA GeForce RTX 5060)
+torch        : 2.11.0+cu128 | transformers 5.23.0 | python 3.13.7
+config       : {"clip_model": "openai/clip-vit-base-patch32", "gpt2": "gpt2", "prefix_len": 10, "max_caption_tokens": 40, "epochs": 15, "batch_size": 32, "lr_mapper": 0.0002, "lr_gpt2": 2e-05, "warmup_frac": 0.1, "weight_decay": 0.01, "grad_clip": 1.0, "seed": 42}
+train:  720 images |  3600 pairs | embeddings (720, 512) | tokens (3600, 40)
+val  :   90 images |   450 pairs | embeddings (90, 512) | tokens (450, 40)
+test :   90 images |   450 pairs | embeddings (90, 512) | tokens (450, 40)
+finetune: total params  155.9M | trainable  155.9M | mapper 31.5M
+frozen  : total params  155.9M | trainable   31.5M | mapper 31.5M
+
+===== run: finetune (freeze_gpt2=False) =====
+epoch  0 | val loss 8.1676 | val ppl  3524.79  (before training)
+epoch  1 | train loss 3.7386 | val loss 2.9501 | val ppl  19.11 |  34.4s  *best
+epoch  2 | train loss 2.7223 | val loss 2.7811 | val ppl  16.14 |  36.2s  *best
+epoch  3 | train loss 2.4560 | val loss 2.7544 | val ppl  15.71 |  35.3s  *best
+epoch  4 | train loss 2.2868 | val loss 2.7754 | val ppl  16.05 |  33.8s
+epoch  5 | train loss 2.1475 | val loss 2.8169 | val ppl  16.73 |  34.1s
+epoch  6 | train loss 2.0409 | val loss 2.8759 | val ppl  17.74 |  27.7s
+epoch  7 | train loss 1.9327 | val loss 2.9229 | val ppl  18.60 |  28.3s
+epoch  8 | train loss 1.8491 | val loss 2.9520 | val ppl  19.14 |  28.1s
+epoch  9 | train loss 1.7728 | val loss 2.9907 | val ppl  19.90 |  28.3s
+epoch 10 | train loss 1.7021 | val loss 3.0483 | val ppl  21.08 |  28.2s
+epoch 11 | train loss 1.6404 | val loss 3.0905 | val ppl  21.99 |  27.3s
+epoch 12 | train loss 1.5852 | val loss 3.1314 | val ppl  22.91 |  26.3s
+epoch 13 | train loss 1.5405 | val loss 3.1674 | val ppl  23.75 |  26.3s
+epoch 14 | train loss 1.5026 | val loss 3.1807 | val ppl  24.06 |  28.5s
+epoch 15 | train loss 1.4754 | val loss 3.2058 | val ppl  24.68 |  31.0s
+total training time: 456s
+
+===== run: frozen (freeze_gpt2=True) =====
+epoch  0 | val loss 8.1676 | val ppl  3524.79  (before training)
+epoch  1 | train loss 3.8499 | val loss 2.9771 | val ppl  19.63 |  21.7s  *best
+epoch  2 | train loss 2.7161 | val loss 2.8712 | val ppl  17.66 |  19.0s  *best
+epoch  3 | train loss 2.4832 | val loss 2.8758 | val ppl  17.74 |  19.1s
+epoch  4 | train loss 2.2949 | val loss 2.9067 | val ppl  18.30 |  19.0s
+epoch  5 | train loss 2.1410 | val loss 2.9702 | val ppl  19.50 |  19.3s
+epoch  6 | train loss 2.0157 | val loss 2.9948 | val ppl  19.98 |  18.4s
+epoch  7 | train loss 1.9052 | val loss 3.0906 | val ppl  21.99 |  19.1s
+epoch  8 | train loss 1.8051 | val loss 3.1407 | val ppl  23.12 |  18.3s
+epoch  9 | train loss 1.7119 | val loss 3.1607 | val ppl  23.59 |  18.7s
+epoch 10 | train loss 1.6272 | val loss 3.2161 | val ppl  24.93 |  19.7s
+epoch 11 | train loss 1.5432 | val loss 3.3282 | val ppl  27.89 |  18.2s
+epoch 12 | train loss 1.4654 | val loss 3.4225 | val ppl  30.65 |  18.6s
+epoch 13 | train loss 1.3895 | val loss 3.5150 | val ppl  33.62 |  19.0s
+epoch 14 | train loss 1.3190 | val loss 3.6243 | val ppl  37.50 |  19.4s
+epoch 15 | train loss 1.2559 | val loss 3.6929 | val ppl  40.16 |  18.7s
+total training time: 287s
+finetune: best epoch 3 | val loss 2.7544 | val ppl 15.71
+frozen  : best epoch 2 | val loss 2.8712 | val ppl 17.66

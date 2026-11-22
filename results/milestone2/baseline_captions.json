@@ -1,0 +1,132 @@
+[
+  {
+    "image_id": "25",
+    "filename": "1007129816.jpg",
+    "greedy_finetune": "A man in a hat and glasses is holding a paper.",
+    "greedy_frozen": "A man in a hat and sunglasses is holding a glass of beer.",
+    "references": [
+      "The man with pierced ears is wearing glasses and an orange hat.",
+      "A man with glasses is wearing a beer can crocheted hat.",
+      "A man with gauges and glasses is wearing a Blitz hat.",
+      "A man in an orange hat starring at something.",
+      "A man wears an orange hat and glasses."
+    ]
+  },
+  {
+    "image_id": "199",
+    "filename": "1071201387.jpg",
+    "greedy_finetune": "A man and woman sitting on a bench.",
+    "greedy_frozen": "A woman is sitting on a bench in front of a man.",
+    "references": [
+      "A man wearing a reflective vest sits on the sidewalk and holds up pamphlets with bicycles on the cover.",
+      "Man in bright yellow vest displays bicycle safety information on street.",
+      "A man and woman talking are interrupted and a man covers his face.",
+      "A man in a vest is sitting in a chair and holding magazines.",
+      "A construction worker holds a sign about bicycling."
+    ]
+  },
+  {
+    "image_id": "395",
+    "filename": "1131056918.jpg",
+    "greedy_finetune": "A group of people are shopping at a mall.",
+    "greedy_frozen": "A woman and a man are walking along a street.",
+    "references": [
+      "Two young attractive women in front of a store drop coins for street performers.",
+      "Two women enjoy the entertainment of street performers.",
+      "Two men pretend to be statutes while women look on.",
+      "Two young women stop and watch street performers.",
+      "Pedestrians interact with street artists."
+    ]
+  },
+  {
+    "image_id": "670",
+    "filename": "123314995.jpg",
+    "greedy_finetune": "Two men in black and white are practicing martial arts.",
+    "greedy_frozen": "A man in a red shirt and a black shirt is holding a black belt.",
+    "references": [
+      "A man holding another man by the back of the head about to punch him in the face.",
+      "A man in red shirt displays his fighting technique on another man in gray shirt.",
+      "One man holds another man's head down and prepares to punch him in the face.",
+      "A man stands in striking position while holding his opponent's head.",
+      "A strong man is hitting to a person."
+    ]
+  },
+  {
+    "image_id": "972",
+    "filename": "1313869424.jpg",
+    "greedy_finetune": "A man in a blue shirt and blue jeans is jumping over a bridge.",
+    "greedy_frozen": "A man is jumping a bridge.",
+    "references": [
+      "A shirtless man is fishing, standing on large rocks that rest next to a boardwalk with a tall lamp post in the forefront.",
+      "A shirtless man in shorts is fishing while standing on some rocks.",
+      "A shirtless man in jean shorts fishing off the rocks.",
+      "A solitary fisherman stands along a riverbank.",
+      "A man with no shirt fishing."
+    ]
+  },
+  {
+    "image_id": "1284",
+    "filename": "139245992.jpg",
+    "greedy_finetune": "A man in a white shirt and blue jeans is playing with a ball.",
+    "greedy_frozen": "A man in a green shirt and a white shirt is playing with a golf ball.",
+    "references": [
+      "An older gentleman, dressed in jeans and a long-sleeved shirt, tosses a small red ball on the beach.",
+      "An elderly man tossing a red rubber ball on the beach.",
+      "A man in jeans at the beach playing with a red ball.",
+      "Man on the beach is throwing a red ball.",
+      "A man plays with a ball at the beach."
+    ]
+  },
+  {
+    "image_id": "1576",
+    "filename": "14559446.jpg",
+    "greedy_finetune": "Two men are standing on a beach.",
+    "greedy_frozen": "A group of people are walking along a beach.",
+    "references": [
+      "Two men wearing hats and holding canes are standing silhouetted against a large body of water with sunlight reflecting off the water and a tree to the side.",
+      "Two men wearing hats and using walking sticks are walking near a body of water during sundown.",
+      "Two men stand beneath a tree as they watch the sunset over the ocean.",
+      "Two mature hikers take a break and admire the sunset over the lake.",
+      "Two men playing golf near water while the sun is setting."
+    ]
+  },
+  {
+    "image_id": "1983",
+    "filename": "1579198375.jpg",
+    "greedy_finetune": "A woman in a red shirt and blue jeans is playing a guitar.",
+    "greedy_frozen": "A woman in a black dress is playing a guitar.",
+    "references": [
+      "Woman singing with a microphone next to a person playing guitar.",
+      "A woman sings into a microphone by a guy playing a guitar.",
+      "A woman sings in a club with a guitarist behind her.",
+      "A female performer singing with her band.",
+      "A band performs in a dimly lit setting."
+    ]
+  },
+  {
+    "image_id": "2131",
+    "filename": "166283675.jpg",
+    "greedy_finetune": "A group of people are sitting on a sidewalk.",
+    "greedy_frozen": "A woman and a man are walking down the street.",
+    "references": [
+      "Several people, including a shirtless man and a woman in purple shorts which say \"P.I.N.K.\" on the back, are walking through a crowded outdoor area.",
+      "Shirtless guy staring off in the distance while three woman are walking past a crowd sitting outside a cafe.",
+      "A shirtless man and three women walk outside near a street cafe.",
+      "Four people dressed for warm weather out on a street walking.",
+      "These people are walking in a crowd of people."
+    ]
+  },
+  {
+    "image_id": "2412",
+    "filename": "179828434.jpg",
+    "greedy_finetune": "A little boy in a white shirt and a white shirt is playing with a toy.",
+    "greedy_frozen": "A young boy is playing with a toy.",
+    "references": [
+      "A little boy is wearing a blue and white shirt while holding a toy animal that is either a crocodile or an alligator.",
+      "A small child wearing a blue and white t-shirt happily holding a yellow plastic alligator.",
+      "A little boy in a light blue shirt playing outside with a toy crocodile.",
+      "A young smiling child holds his toy alligator up to the camera.",
+      "A little boy holding a baby reptile."
+    ]
+  }
+]

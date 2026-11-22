@@ -1,0 +1,56 @@
+[
+  {
+    "image_id": "25",
+    "filename": "1007129816.jpg",
+    "T=0.7": [
+      "A bald man with a hat and glasses is holding a camera.",
+      "A man wearing a black hat is smiling.",
+      "A man in a white shirt and blue pants has a very large telescope.",
+      "A bald man with a beard and glasses.",
+      "A bald man with a face and a beard."
+    ],
+    "T=1.0": [
+      "A bald man is getting ready to flip a coin.",
+      "A man wearing a dome hat is flipping through computer terminals.",
+      "A man in a white shirt and an orange cap appears to be holding a hard drive.",
+      "A bald man with blue glasses and a black tie holds an oblong bag for that part of the job.",
+      "A bearded man with a face filled with collage of monograms holding a wheeled chair and black glasses."
+    ]
+  },
+  {
+    "image_id": "199",
+    "filename": "1071201387.jpg",
+    "T=0.7": [
+      "A woman sits on a bench.",
+      "A woman sits on the sidewalk and talks to a man.",
+      "A man and woman are sitting on a sidewalk and laughing.",
+      "Two men are sitting on a bench.",
+      "A couple sitting on a bench with a bottle of wine and a bottle of wine."
+    ],
+    "T=1.0": [
+      "A young couple is sitting at a park bench.",
+      "A couple sitting down in a cafe having a discussion about their the upcoming magazine.",
+      "A man and woman are sitting on a sidewalk and in a sitting position.",
+      "Two older women sit outside, laughing.",
+      "A couple sitting on a bench watching a man in a red vest walk on a riverbank."
+    ]
+  },
+  {
+    "image_id": "395",
+    "filename": "1131056918.jpg",
+    "T=0.7": [
+      "A woman is selling a bunch of merchandise.",
+      "A crowd of people sit around a wooden platform.",
+      "A group of people walk through a shopping mall.",
+      "People stand outside and talk about what they have been buying at the market.",
+      "A crowd of people are gathering in front of a building."
+    ],
+    "T=1.0": [
+      "A woman is selling plastic bags to a crowd.",
+      "A crowd of people sit around a big, brown, concrete structure while some wait in line.",
+      "A group of people sits in a wooden cart in the street.",
+      "People who are waiting at a shopping mall for their items at an open field.",
+      "A crowd of people take a walk together."
+    ]
+  }
+]

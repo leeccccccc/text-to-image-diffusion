@@ -31,6 +31,33 @@ The fixed subset is stored in [`data/split_manifest.csv`](data/split_manifest.cs
 - [`results/milestone1/samples.json`](results/milestone1/samples.json) — full details for the 5 runs (padded token IDs, attention mask, first embedding values)
 - [`results/milestone1/run_summary.json`](results/milestone1/run_summary.json) — counts, models, package versions
 
+## Milestone 2 — CLIP prefix conditioning + GPT-2 captioning
+
+[`notebooks/02_clip_gpt2_captioning.ipynb`](notebooks/02_clip_gpt2_captioning.ipynb) trains and evaluates the captioner on the Milestone 1 features.
+
+| Step | What it does |
+|---|---|
+| Embedding injection | **Prefix conditioning** (ClipCap-style): CLIP embedding [512] → MLP (512→3840→10×768, tanh) → 10 prefix vectors prepended to the GPT-2 word embeddings ([`src/model.py`](src/model.py)) |
+| Training | next-token cross-entropy on caption tokens only; AdamW, 15 epochs, best-val checkpoint; two runs: **finetune** (mapper + GPT-2) and **frozen** (mapper only) ([`src/train.py`](src/train.py)) |
+| Baseline captions | greedy decoding on 10 evenly spaced test images |
+| Decoding strategies | greedy, beam search (k=3, 5), nucleus sampling (p=0.9, T=0.7/1.0), implemented from scratch ([`src/decoding.py`](src/decoding.py)) |
+| Metrics | corpus BLEU-1/4, CLIPScore, length, vocabulary, distinct-1/2, % unique ([`src/metrics.py`](src/metrics.py)) |
+
+### Results (90 test images)
+
+| model / decoding | BLEU-4 | CLIPScore | distinct-2 |
+|---|---:|---:|---:|
+| finetune, greedy | 15.1 | 0.688 | 0.30 |
+| finetune, beam k=5 | **16.5** | **0.696** | 0.29 |
+| finetune, nucleus p=0.9 T=0.7 | 13.8 | 0.674 | 0.55 |
+| finetune, nucleus p=0.9 T=1.0 | 5.6 | 0.650 | 0.72 |
+| frozen, greedy | 15.9 | 0.666 | 0.33 |
+| human reference (vs other 4) | 14.5 | 0.817 | 0.75 |
+
+Best validation perplexity: finetune 15.7 (epoch 3), frozen 17.7 (epoch 2); both overfit afterwards.
+
+Outputs in [`results/milestone2/`](results/milestone2/): `training_log.txt`, `training_log_{finetune,frozen}.csv`, `step_log_*.csv`, `loss_curve.png`, `baseline_captions.{json,png}`, `decoding_metrics.csv`, `decoding_samples.json`, `nucleus_diversity.json`, `decoding_comparison.png`, `run_summary.json`.
+
 ## Setup
 
 ```bash
@@ -44,7 +71,10 @@ pip install -r requirements.txt
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace notebooks/01_baseline_pipeline.ipynb
+cd notebooks && jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=3600 02_clip_gpt2_captioning.ipynb
 ```
+
+Milestone 2 needs the `features/` written by Milestone 1 and takes ~15 min on an RTX 5060 (both training runs + evaluation).
 
 or open the notebook and use *Restart & Run All*. A GPU is used if available but is not required.
 
@@ -61,5 +91,8 @@ notebooks/01_baseline_pipeline.ipynb   Milestone 1 notebook (with outputs)
 data/split_manifest.csv                fixed subset (image IDs + split)
 data/captions_clean.csv                cleaned captions
 results/milestone1/                    test-run figure and JSON summaries
+notebooks/02_clip_gpt2_captioning.ipynb Milestone 2 notebook (with outputs)
+src/                                   model, training, decoding, metrics
+results/milestone2/                    training logs, captions, decoding metrics
 requirements.txt                       tested package versions
 ```

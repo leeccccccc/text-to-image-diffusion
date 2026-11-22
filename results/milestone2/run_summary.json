@@ -1,0 +1,76 @@
+{
+  "config": {
+    "clip_model": "openai/clip-vit-base-patch32",
+    "gpt2": "gpt2",
+    "prefix_len": 10,
+    "max_caption_tokens": 40,
+    "epochs": 15,
+    "batch_size": 32,
+    "lr_mapper": 0.0002,
+    "lr_gpt2": 2e-05,
+    "warmup_frac": 0.1,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "seed": 42
+  },
+  "data": {
+    "train": {
+      "images": 720,
+      "pairs": 3600
+    },
+    "val": {
+      "images": 90,
+      "pairs": 450
+    },
+    "test": {
+      "images": 90,
+      "pairs": 450
+    }
+  },
+  "best": {
+    "finetune": {
+      "epoch": 3,
+      "train_loss": 2.4559613423745654,
+      "val_loss": 2.7543805217056825,
+      "val_ppl": 15.711305075078554
+    },
+    "frozen": {
+      "epoch": 2,
+      "train_loss": 2.7161141707735377,
+      "val_loss": 2.8711540825933004,
+      "val_ppl": 17.657384525489935
+    }
+  },
+  "train_time_s": {
+    "finetune": 453.89732336997986,
+    "frozen": 286.000346660614
+  },
+  "params": {
+    "finetune": {
+      "total": 155908608,
+      "trainable": 155908608
+    },
+    "frozen": {
+      "total": 155908608,
+      "trainable": 31468800
+    }
+  },
+  "sample_image_ids": [
+    "25",
+    "199",
+    "395",
+    "670",
+    "972",
+    "1284",
+    "1576",
+    "1983",
+    "2131",
+    "2412"
+  ],
+  "versions": {
+    "python": "3.13.7",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.23.0"
+  },
+  "device": "NVIDIA GeForce RTX 5060"
+}

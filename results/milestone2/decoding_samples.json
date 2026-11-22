@@ -1,0 +1,122 @@
+[
+  {
+    "image_id": "25",
+    "filename": "1007129816.jpg",
+    "captions": {
+      "greedy": "A man in a hat and glasses is holding a paper.",
+      "beam (k=3)": "A balding man with glasses and a hat is sitting on a chair.",
+      "beam (k=5)": "A balding man with glasses and a hat is looking at a computer.",
+      "nucleus (p=0.9, T=0.7)": "A man with a white hat and a black cap is wearing glasses.",
+      "nucleus (p=0.9, T=1.0)": "A man with a white face and gray hair with a gold plaid hat with it's top on."
+    },
+    "reference": "The man with pierced ears is wearing glasses and an orange hat."
+  },
+  {
+    "image_id": "199",
+    "filename": "1071201387.jpg",
+    "captions": {
+      "greedy": "A man and woman sitting on a bench.",
+      "beam (k=3)": "A man and a woman sitting on a bench.",
+      "beam (k=5)": "A man and a woman sitting on a bench.",
+      "nucleus (p=0.9, T=0.7)": "A woman and a man sit on a bench.",
+      "nucleus (p=0.9, T=1.0)": "A woman and man sit down."
+    },
+    "reference": "A man wearing a reflective vest sits on the sidewalk and holds up pamphlets with bicycles on the cover."
+  },
+  {
+    "image_id": "395",
+    "filename": "1131056918.jpg",
+    "captions": {
+      "greedy": "A group of people are shopping at a mall.",
+      "beam (k=3)": "A group of people are shopping at a mall.",
+      "beam (k=5)": "A group of people are shopping at a mall.",
+      "nucleus (p=0.9, T=0.7)": "People sit at a restaurant.",
+      "nucleus (p=0.9, T=1.0)": "The city center is packed with people in red dress."
+    },
+    "reference": "Two young attractive women in front of a store drop coins for street performers."
+  },
+  {
+    "image_id": "670",
+    "filename": "123314995.jpg",
+    "captions": {
+      "greedy": "Two men in black and white are practicing martial arts.",
+      "beam (k=3)": "A man in a white shirt and black pants is performing a martial arts move.",
+      "beam (k=5)": "A man in a white shirt and black pants is performing a martial arts move.",
+      "nucleus (p=0.9, T=0.7)": "Two men in black pull out their belts and matchsticks.",
+      "nucleus (p=0.9, T=1.0)": "An elderly man in a dark gray shirt and black pants is holding up a four-foot bowling ball against the body of a person in a black t"
+    },
+    "reference": "A man holding another man by the back of the head about to punch him in the face."
+  },
+  {
+    "image_id": "972",
+    "filename": "1313869424.jpg",
+    "captions": {
+      "greedy": "A man in a blue shirt and blue jeans is jumping over a bridge.",
+      "beam (k=3)": "A man in a blue shirt is jumping over a bridge.",
+      "beam (k=5)": "A man is jumping over a bridge.",
+      "nucleus (p=0.9, T=0.7)": "A man standing on a ledge overlooking a lake.",
+      "nucleus (p=0.9, T=1.0)": "A man jumps over a bridge to swim."
+    },
+    "reference": "A shirtless man is fishing, standing on large rocks that rest next to a boardwalk with a tall lamp post in the forefront."
+  },
+  {
+    "image_id": "1284",
+    "filename": "139245992.jpg",
+    "captions": {
+      "greedy": "A man in a white shirt and blue jeans is playing with a ball.",
+      "beam (k=3)": "A man in a white shirt is throwing a ball.",
+      "beam (k=5)": "A man in a white shirt is throwing a ball in the water.",
+      "nucleus (p=0.9, T=0.7)": "Man in a yellow shirt and jeans is playing with a baseball bat.",
+      "nucleus (p=0.9, T=1.0)": "A man in a white tee shirt is holding his head in the air as a pond fills the shallow water."
+    },
+    "reference": "An older gentleman, dressed in jeans and a long-sleeved shirt, tosses a small red ball on the beach."
+  },
+  {
+    "image_id": "1576",
+    "filename": "14559446.jpg",
+    "captions": {
+      "greedy": "Two men are standing on a beach.",
+      "beam (k=3)": "Two men are standing on a beach.",
+      "beam (k=5)": "Two men and a woman are standing on the beach.",
+      "nucleus (p=0.9, T=0.7)": "People are standing on a large rocky beach.",
+      "nucleus (p=0.9, T=1.0)": "Five men wearing big white slacks and red hats view a lake."
+    },
+    "reference": "Two men wearing hats and holding canes are standing silhouetted against a large body of water with sunlight reflecting off the water and a tree to the side."
+  },
+  {
+    "image_id": "1983",
+    "filename": "1579198375.jpg",
+    "captions": {
+      "greedy": "A woman in a red shirt and blue jeans is playing a guitar.",
+      "beam (k=3)": "A woman in a white shirt and black pants is playing a guitar.",
+      "beam (k=5)": "A woman in a white shirt and black pants is playing a guitar.",
+      "nucleus (p=0.9, T=0.7)": "Two female musicians playing a guitar and singing.",
+      "nucleus (p=0.9, T=1.0)": "A woman in a blue shirt is playing the electric guitar with two people and a person next to her."
+    },
+    "reference": "Woman singing with a microphone next to a person playing guitar."
+  },
+  {
+    "image_id": "2131",
+    "filename": "166283675.jpg",
+    "captions": {
+      "greedy": "A group of people are sitting on a sidewalk.",
+      "beam (k=3)": "A group of people are walking down a street.",
+      "beam (k=5)": "A woman and a man are walking down a street.",
+      "nucleus (p=0.9, T=0.7)": "Two women are kissing in a public park.",
+      "nucleus (p=0.9, T=1.0)": "A woman in a red top and blue shorts is on a coffee stand with her feet on the sidewalk."
+    },
+    "reference": "Several people, including a shirtless man and a woman in purple shorts which say \"P.I.N.K.\" on the back, are walking through a crowded outdoor area."
+  },
+  {
+    "image_id": "2412",
+    "filename": "179828434.jpg",
+    "captions": {
+      "greedy": "A little boy in a white shirt and a white shirt is playing with a toy.",
+      "beam (k=3)": "A little boy is playing with a toy.",
+      "beam (k=5)": "A little boy and a little girl play in the grass.",
+      "nucleus (p=0.9, T=0.7)": "A little boy in a white shirt and a red tank top is playing with a stuffed bird.",
+      "nucleus (p=0.9, T=1.0)": "A young child plays with a brown mat."
+    },
+    "reference": "A little boy is wearing a blue and white shirt while holding a toy animal that is either a crocodile or an alligator."
+  }
+]

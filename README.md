@@ -50,18 +50,20 @@ The fixed subset is stored in [`data/split_manifest.csv`](data/split_manifest.cs
 
 ### Results (90 test images)
 
-| model / decoding | BLEU-4 | CLIPScore | distinct-2 |
-|---|---:|---:|---:|
-| finetune, greedy | 15.1 | 0.688 | 0.30 |
-| finetune, beam k=5 | **16.5** | **0.696** | 0.29 |
-| finetune, nucleus p=0.9 T=0.7 | 13.8 | 0.674 | 0.55 |
-| finetune, nucleus p=0.9 T=1.0 | 5.6 | 0.650 | 0.72 |
-| frozen, greedy | 15.9 | 0.666 | 0.33 |
-| human reference (vs other 4) | 14.5 | 0.817 | 0.75 |
+| model / decoding | BLEU-4 (5 refs) | BLEU-4 (refs 2–5) | CLIPScore | distinct-2 |
+|---|---:|---:|---:|---:|
+| finetune, greedy | 15.1 | 13.3 | 0.688 | 0.30 |
+| finetune, beam k=5 | **16.5** | **15.0** | **0.696** | 0.29 |
+| finetune, nucleus p=0.9 T=0.7 | 13.8 | 12.1 | 0.674 | 0.55 |
+| finetune, nucleus p=0.9 T=1.0 | 5.6 | 3.5 | 0.650 | 0.72 |
+| frozen, greedy | 15.9 | 13.9 | 0.666 | 0.33 |
+| human reference #1 (vs refs 2–5) | — | 14.5 | 0.817 | 0.75 |
+
+The human row can only be scored against the other four references, so the `refs 2–5` column is the fair comparison (notebook section 9). Reference #1 is usually the longest caption (19.0 words vs 12.5 averaged over all five).
 
 Best validation perplexity: finetune 15.7 (epoch 3), frozen 17.7 (epoch 2); both overfit afterwards.
 
-Outputs in [`results/milestone2/`](results/milestone2/): `training_log.txt`, `training_log_{finetune,frozen}.csv`, `step_log_*.csv`, `loss_curve.png`, `baseline_captions.{json,png}`, `decoding_metrics.csv`, `decoding_samples.json`, `nucleus_diversity.json`, `decoding_comparison.png`, `run_summary.json`.
+Outputs in [`results/milestone2/`](results/milestone2/): `training_log.txt`, `training_log_{finetune,frozen}.csv`, `step_log_*.csv`, `loss_curve.png`, `baseline_captions.{json,png}`, `decoding_metrics.csv`, `test_captions.csv`, `decoding_samples.json`, `nucleus_diversity.json`, `decoding_comparison.png`, `run_summary.json`.
 
 ## Setup
 

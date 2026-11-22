@@ -1,0 +1,541 @@
+model,strategy,image_id,caption
+finetune,greedy,25,A man in a hat and glasses is holding a paper.
+finetune,greedy,34,A black dog is running through a grassy field.
+finetune,greedy,51,A man in a white shirt and black pants is performing a martial arts move.
+finetune,greedy,89,Two men and a woman are skiing in the snow.
+finetune,greedy,97,A man in a blue shirt and blue jeans is climbing a ladder.
+finetune,greedy,124,A group of people are standing in front of a statue of a woman.
+finetune,greedy,133,Three men are climbing a ladder into a snow covered cave.
+finetune,greedy,134,Two men in blue uniforms are playing a baseball game.
+finetune,greedy,137,A construction worker is standing on a scaffolding.
+finetune,greedy,199,A man and woman sitting on a bench.
+finetune,greedy,219,A little boy and a little girl are sitting on a grassy field.
+finetune,greedy,222,A group of men are jumping into the water.
+finetune,greedy,228,A woman in a red shirt and blue jeans is preparing a meal.
+finetune,greedy,246,A man in a red shirt is cooking a meal.
+finetune,greedy,259,"Three men climb a steep, rocky mountain."
+finetune,greedy,279,A little girl in a blue dress is jumping on a rope.
+finetune,greedy,304,A man and a woman are swimming in the water.
+finetune,greedy,318,A woman in a blue shirt and jeans is sitting at a counter with a bottle of beer.
+finetune,greedy,340,"A woman in a blue jacket and black pants climbs a steep, rocky mountain."
+finetune,greedy,395,A group of people are shopping at a mall.
+finetune,greedy,434,A group of people are gathered around a fire.
+finetune,greedy,472,A woman in a white shirt and black pants is playing a ball.
+finetune,greedy,487,A woman in a blue shirt and blue shorts jumps into a pool.
+finetune,greedy,520,A man in a red shirt is sitting in a bar with a drink.
+finetune,greedy,539,A woman in a red shirt holds a small object in her hand.
+finetune,greedy,565,A little girl in a pink dress is sewing a piece of wood.
+finetune,greedy,615,A man in a blue shirt and blue jeans is standing on a ledge.
+finetune,greedy,654,Two young boys are sitting on a wooden bench.
+finetune,greedy,661,A woman in a white dress is performing a dance.
+finetune,greedy,670,Two men in black and white are practicing martial arts.
+finetune,greedy,734,A group of people ride a bike through the woods.
+finetune,greedy,748,A group of people are sitting on a sidewalk.
+finetune,greedy,754,A young boy is floating in the water.
+finetune,greedy,760,A man and woman sit on a bench outside.
+finetune,greedy,828,Two men are jumping into the water.
+finetune,greedy,856,A man in a white shirt and black pants is preparing a meal.
+finetune,greedy,887,A woman in a white shirt is playing a clarinet.
+finetune,greedy,906,A man in a white shirt and black pants is standing in front of a police car.
+finetune,greedy,917,A man in a red shirt and jeans is cooking a meal.
+finetune,greedy,972,A man in a blue shirt and blue jeans is jumping over a bridge.
+finetune,greedy,973,A girl in a blue shirt and blue shorts is sitting on a boat.
+finetune,greedy,1023,A man and a woman are sitting in a car.
+finetune,greedy,1030,A man and woman are sitting on a subway train.
+finetune,greedy,1044,A young boy in a blue shirt and blue jeans is standing on a rock.
+finetune,greedy,1072,A man in a blue shirt and jeans is sitting in a store.
+finetune,greedy,1117,Two men jumping into the water.
+finetune,greedy,1196,A little girl is cooking in a pot.
+finetune,greedy,1202,A young boy and a girl are standing on a tree.
+finetune,greedy,1206,A man in a white shirt and jeans is cooking a meal.
+finetune,greedy,1284,A man in a white shirt and blue jeans is playing with a ball.
+finetune,greedy,1305,A man in a white shirt and jeans is sitting on a sidewalk.
+finetune,greedy,1306,A man in a white shirt is jumping into a pool.
+finetune,greedy,1310,A group of people are gathered in a city.
+finetune,greedy,1343,A man in a blue shirt and blue shorts is jumping into a pool.
+finetune,greedy,1358,A young girl in a red shirt and blue jeans is walking down a street.
+finetune,greedy,1390,A man in a white shirt and blue jeans is sitting on a grassy field.
+finetune,greedy,1401,A man in a blue shirt and blue jeans is standing on a beach.
+finetune,greedy,1417,A group of people are sitting in a park.
+finetune,greedy,1480,A man in a white shirt and black pants is performing a dance.
+finetune,greedy,1576,Two men are standing on a beach.
+finetune,greedy,1594,A group of people are performing in a park.
+finetune,greedy,1610,Two young children play with a wooden board.
+finetune,greedy,1646,A group of people walk along a beach.
+finetune,greedy,1723,A man in a white shirt and black pants sits on a bench.
+finetune,greedy,1771,A boy in a blue shirt and blue jeans is playing on a sand dune.
+finetune,greedy,1821,A man in a white shirt and jeans is sitting on a bench.
+finetune,greedy,1833,A brown dog is running through a field.
+finetune,greedy,1895,A woman in a white dress is sitting on a tree with flowers.
+finetune,greedy,1981,A man in a red shirt and jeans is cooking a meal.
+finetune,greedy,1983,A woman in a red shirt and blue jeans is playing a guitar.
+finetune,greedy,1984,A woman in a red shirt is playing a guitar.
+finetune,greedy,1987,A young girl in a blue dress is sitting on a rock.
+finetune,greedy,2044,Three men and a woman are sitting on a beach.
+finetune,greedy,2054,Two young boys are playing with a toy.
+finetune,greedy,2103,A young girl in a blue bikini is swimming in a pool.
+finetune,greedy,2112,Two young children are playing in the grass.
+finetune,greedy,2113,A woman in a red dress is jumping up and down on a train.
+finetune,greedy,2124,A brown dog is running through a grassy field.
+finetune,greedy,2130,Two men are standing in a grassy area.
+finetune,greedy,2131,A group of people are sitting on a sidewalk.
+finetune,greedy,2139,A man in a white shirt and a black shirt is sitting on a white cart.
+finetune,greedy,2161,A man in a white shirt is blowing bubbles in a city.
+finetune,greedy,2180,A woman in a red shirt and a black skirt is painting a portrait of a woman in a red shirt and a black skirt.
+finetune,greedy,2197,A group of girls are playing soccer.
+finetune,greedy,2260,A man in a red shirt and jeans is cooking a hamburger.
+finetune,greedy,2265,A man in a blue shirt and blue shorts is jumping off a boat.
+finetune,greedy,2319,A woman and a man are sitting in a cafe.
+finetune,greedy,2330,A group of people are sitting on a bench outside.
+finetune,greedy,2410,A woman in a red dress is cooking a cup of coffee.
+finetune,greedy,2412,A little boy in a white shirt and a white shirt is playing with a toy.
+finetune,beam (k=3),25,A balding man with glasses and a hat is sitting on a chair.
+finetune,beam (k=3),34,A black and white dog running through a grassy field.
+finetune,beam (k=3),51,A man in a white shirt and black pants is performing a martial arts move.
+finetune,beam (k=3),89,Two men and a woman are skiing in the snow.
+finetune,beam (k=3),97,A construction worker is standing on a scaffolding.
+finetune,beam (k=3),124,A group of people are standing in front of a statue of a woman.
+finetune,beam (k=3),133,A group of people are working on the ice.
+finetune,beam (k=3),134,A young boy in a white shirt is throwing a baseball into a crowd.
+finetune,beam (k=3),137,A construction worker is standing on a scaffold.
+finetune,beam (k=3),199,A man and a woman sitting on a bench.
+finetune,beam (k=3),219,A little boy and a little girl are sitting on a grassy field.
+finetune,beam (k=3),222,A group of people are jumping into the water.
+finetune,beam (k=3),228,A woman in a white shirt and blue jeans is preparing food.
+finetune,beam (k=3),246,A man in a red shirt is cooking a meal.
+finetune,beam (k=3),259,A group of people are climbing a mountain.
+finetune,beam (k=3),279,A little girl in a blue dress is jumping on a rope.
+finetune,beam (k=3),304,A man and a woman are swimming in the water.
+finetune,beam (k=3),318,A woman and a man are sitting in a cafe.
+finetune,beam (k=3),340,A woman is climbing a mountain.
+finetune,beam (k=3),395,A group of people are shopping at a mall.
+finetune,beam (k=3),434,A group of people are gathered outside of a building.
+finetune,beam (k=3),472,A woman in a white shirt and black pants is playing a ball.
+finetune,beam (k=3),487,A woman in a blue dress jumps into the water.
+finetune,beam (k=3),520,A man in a blue shirt and jeans is sitting at a table.
+finetune,beam (k=3),539,A woman in a blue shirt and blue jeans holds a vial of vials of vials of vials of vials.
+finetune,beam (k=3),565,A little girl in a pink dress is sewing.
+finetune,beam (k=3),615,A man in a white shirt and blue jeans is standing on a ladder.
+finetune,beam (k=3),654,Two young boys and a girl are sitting on a beach.
+finetune,beam (k=3),661,A woman in a white dress is performing a dance.
+finetune,beam (k=3),670,A man in a white shirt and black pants is performing a martial arts move.
+finetune,beam (k=3),734,A group of people are riding on a dirt road.
+finetune,beam (k=3),748,A group of people are sitting on the sidewalk.
+finetune,beam (k=3),754,A young boy is floating in the water.
+finetune,beam (k=3),760,A man and a woman sit at a table.
+finetune,beam (k=3),828,Two people are jumping into the water.
+finetune,beam (k=3),856,A man in a white shirt and a black shirt is preparing fish.
+finetune,beam (k=3),887,A woman is playing a clarinet.
+finetune,beam (k=3),906,A man in a white shirt and black pants is standing in front of a camera.
+finetune,beam (k=3),917,A young man in a white shirt and black pants is cooking in a kitchen.
+finetune,beam (k=3),972,A man in a blue shirt is jumping over a bridge.
+finetune,beam (k=3),973,A girl in a blue shirt and blue shorts is sitting on a rock.
+finetune,beam (k=3),1023,A man in a white shirt and black pants is standing in front of a man in a white shirt and black pants.
+finetune,beam (k=3),1030,A man and a woman are sitting on a subway train.
+finetune,beam (k=3),1044,A young boy in a blue shirt and blue jeans is sitting on a rock.
+finetune,beam (k=3),1072,A man in a blue shirt and jeans is sitting at a counter.
+finetune,beam (k=3),1117,Two men jumping into the water.
+finetune,beam (k=3),1196,A little girl in a pink dress is cooking in a pot.
+finetune,beam (k=3),1202,A young boy and a girl are standing in a field.
+finetune,beam (k=3),1206,A man in a white shirt and black pants is cooking in a kitchen.
+finetune,beam (k=3),1284,A man in a white shirt is throwing a ball.
+finetune,beam (k=3),1305,A man and a woman are walking down a street.
+finetune,beam (k=3),1306,A man in a white shirt and blue shorts jumps into a pool.
+finetune,beam (k=3),1310,A group of people are gathered in front of a building.
+finetune,beam (k=3),1343,A man in a white shirt and blue shorts is jumping into a pool.
+finetune,beam (k=3),1358,A young woman in a white shirt is walking down the street.
+finetune,beam (k=3),1390,A man in a white shirt is sitting on a grassy field with a ball in his hand.
+finetune,beam (k=3),1401,A man and a woman are on a beach.
+finetune,beam (k=3),1417,A group of people are sitting in front of a camera.
+finetune,beam (k=3),1480,A man in a white shirt and black pants is performing in front of a crowd.
+finetune,beam (k=3),1576,Two men are standing on a beach.
+finetune,beam (k=3),1594,A group of people are performing in a park.
+finetune,beam (k=3),1610,A young boy and a young girl play in a park.
+finetune,beam (k=3),1646,A group of people walk along the beach.
+finetune,beam (k=3),1723,A man in a white shirt is sitting on a bench.
+finetune,beam (k=3),1771,A boy in a blue shirt and blue jeans is playing on the beach.
+finetune,beam (k=3),1821,A man in a white shirt and black pants is sitting on a bicycle.
+finetune,beam (k=3),1833,A brown dog is running through the sand.
+finetune,beam (k=3),1895,A woman in a pink dress is sitting on a wooden bench.
+finetune,beam (k=3),1981,A man in a white shirt and black pants is sitting on a grill in a wooded area.
+finetune,beam (k=3),1983,A woman in a white shirt and black pants is playing a guitar.
+finetune,beam (k=3),1984,A woman in a red shirt is playing a guitar.
+finetune,beam (k=3),1987,A young girl is sitting on a rock.
+finetune,beam (k=3),2044,A group of people are sitting on a beach.
+finetune,beam (k=3),2054,Two young boys are playing with a toy.
+finetune,beam (k=3),2103,A young girl is swimming in a pool.
+finetune,beam (k=3),2112,Two young children are playing in the grass.
+finetune,beam (k=3),2113,A woman in a white shirt and black pants is jumping up and down on a train.
+finetune,beam (k=3),2124,A black and white dog is running through a grassy field.
+finetune,beam (k=3),2130,A man and a woman are standing in a grassy area.
+finetune,beam (k=3),2131,A group of people are walking down a street.
+finetune,beam (k=3),2139,A man in a white shirt and a black shirt is sitting in front of a tractor.
+finetune,beam (k=3),2161,A man in a white shirt and black pants is blowing bubbles in the air.
+finetune,beam (k=3),2180,A woman is painting a portrait of herself on a wall.
+finetune,beam (k=3),2197,A group of girls are playing soccer in a soccer field.
+finetune,beam (k=3),2260,A man in a white shirt and black pants cooking in a kitchen.
+finetune,beam (k=3),2265,A man in a blue shirt and blue shorts is jumping off a boat.
+finetune,beam (k=3),2319,A group of people are sitting on a sidewalk in front of a bakery.
+finetune,beam (k=3),2330,A group of people are sitting in a park.
+finetune,beam (k=3),2410,A woman in a red dress is cooking a cup of coffee.
+finetune,beam (k=3),2412,A little boy is playing with a toy.
+finetune,beam (k=5),25,A balding man with glasses and a hat is looking at a computer.
+finetune,beam (k=5),34,A black and white dog running through a grassy field.
+finetune,beam (k=5),51,A man in a white shirt and black pants is performing a martial arts move.
+finetune,beam (k=5),89,"A group of skiers, snowboarders, snowboarders, snowboarders, snowboarders, snowboarders, snowboarders,"
+finetune,beam (k=5),97,A construction worker is standing on a scaffolding.
+finetune,beam (k=5),124,A group of people are standing in front of a statue of a woman.
+finetune,beam (k=5),133,A group of people are standing on top of a rock face.
+finetune,beam (k=5),134,A young boy in a white shirt is throwing a baseball into a crowd.
+finetune,beam (k=5),137,A construction worker is standing on a scaffold.
+finetune,beam (k=5),199,A man and a woman sitting on a bench.
+finetune,beam (k=5),219,A little boy and a little girl are sitting on a grassy field.
+finetune,beam (k=5),222,A group of people are jumping into the water.
+finetune,beam (k=5),228,A woman in a white shirt and blue jeans is preparing food.
+finetune,beam (k=5),246,A man in a red shirt is cooking a meal.
+finetune,beam (k=5),259,A group of people are climbing a mountain.
+finetune,beam (k=5),279,A little girl in a blue jumpsuit is jumping in the air.
+finetune,beam (k=5),304,A man and a woman are sitting on a beach.
+finetune,beam (k=5),318,A woman and a man are sitting in a cafe.
+finetune,beam (k=5),340,A woman is climbing a mountain.
+finetune,beam (k=5),395,A group of people are shopping at a mall.
+finetune,beam (k=5),434,A group of people are gathered in front of a building.
+finetune,beam (k=5),472,A woman in a white shirt and black pants is swinging a baseball bat.
+finetune,beam (k=5),487,A young woman is jumping into the water.
+finetune,beam (k=5),520,A man in a blue shirt and jeans is sitting at a table.
+finetune,beam (k=5),539,A woman in a blue shirt and blue jeans is holding a vial of water.
+finetune,beam (k=5),565,A little girl in a pink dress is sewing.
+finetune,beam (k=5),615,A man in a white shirt and black pants is standing on a ladder.
+finetune,beam (k=5),654,Two young boys and a girl are sitting on a beach.
+finetune,beam (k=5),661,A woman in a white dress is performing a dance.
+finetune,beam (k=5),670,A man in a white shirt and black pants is performing a martial arts move.
+finetune,beam (k=5),734,A group of men and women ride a bike through the woods.
+finetune,beam (k=5),748,A group of people are sitting in a park.
+finetune,beam (k=5),754,A young boy in a white shirt is floating in the water.
+finetune,beam (k=5),760,A man and a woman sit at a table.
+finetune,beam (k=5),828,A man and a woman are jumping into the water.
+finetune,beam (k=5),856,A man in a white shirt and blue jeans is chopping fish.
+finetune,beam (k=5),887,A woman playing a clarinet.
+finetune,beam (k=5),906,A man in a white shirt and black pants is standing in front of a police car.
+finetune,beam (k=5),917,A young man in a white shirt and black pants cooking in a kitchen.
+finetune,beam (k=5),972,A man is jumping over a bridge.
+finetune,beam (k=5),973,A girl in a blue shirt and blue shorts is underwater in a lake.
+finetune,beam (k=5),1023,A man in a white shirt and black pants is standing in front of a man in a white shirt and black pants.
+finetune,beam (k=5),1030,A man and a woman are sitting on a subway train.
+finetune,beam (k=5),1044,A young boy in a blue shirt and blue jeans is standing in a wooded area.
+finetune,beam (k=5),1072,A man in a blue shirt and jeans is sitting at a counter.
+finetune,beam (k=5),1117,Two men jumping into the water.
+finetune,beam (k=5),1196,A little girl with brown hair is cooking in a pot.
+finetune,beam (k=5),1202,A young boy and a young girl are standing in front of a tree.
+finetune,beam (k=5),1206,A man grilling vegetables.
+finetune,beam (k=5),1284,A man in a white shirt is throwing a ball in the water.
+finetune,beam (k=5),1305,A man and a woman are walking down a street.
+finetune,beam (k=5),1306,A man in a white shirt jumps into a pool.
+finetune,beam (k=5),1310,A group of people are gathered in front of a building.
+finetune,beam (k=5),1343,A man in a white shirt and blue shorts is jumping into a pool.
+finetune,beam (k=5),1358,A young girl is walking down the street.
+finetune,beam (k=5),1390,A man in a white shirt is sitting on a grassy field.
+finetune,beam (k=5),1401,A man and a woman are on the beach.
+finetune,beam (k=5),1417,A group of people are sitting in front of a camera.
+finetune,beam (k=5),1480,A man in a white shirt and black pants is performing in front of a crowd of people.
+finetune,beam (k=5),1576,Two men and a woman are standing on the beach.
+finetune,beam (k=5),1594,A group of people are performing in a park.
+finetune,beam (k=5),1610,A young boy and a young girl play in a park.
+finetune,beam (k=5),1646,A group of people walk along the beach.
+finetune,beam (k=5),1723,A man in a white shirt is sitting on a bench.
+finetune,beam (k=5),1771,A boy in a blue shirt and blue jeans is playing on the beach.
+finetune,beam (k=5),1821,A man in a white shirt and black pants is sitting on a bicycle.
+finetune,beam (k=5),1833,A brown dog is running through the sand.
+finetune,beam (k=5),1895,A woman in a white shirt and blue jeans is sitting in front of a tree.
+finetune,beam (k=5),1981,A man in a white shirt and black pants is sitting on a grill.
+finetune,beam (k=5),1983,A woman in a white shirt and black pants is playing a guitar.
+finetune,beam (k=5),1984,A woman in a white shirt is playing a guitar.
+finetune,beam (k=5),1987,A young girl is sitting on a rock.
+finetune,beam (k=5),2044,A group of people are sitting on a beach.
+finetune,beam (k=5),2054,Two young boys are playing in a park.
+finetune,beam (k=5),2103,A young girl swimming in a pool.
+finetune,beam (k=5),2112,Two young children are playing in the grass.
+finetune,beam (k=5),2113,A woman in a white shirt and black pants is jumping up and down on a subway train.
+finetune,beam (k=5),2124,A brown dog is running through a grassy field.
+finetune,beam (k=5),2130,A man and a woman are sitting in a grassy area.
+finetune,beam (k=5),2131,A woman and a man are walking down a street.
+finetune,beam (k=5),2139,A man in a white shirt and a black shirt is sitting in front of a tractor.
+finetune,beam (k=5),2161,A man in a white shirt is blowing bubbles in the air.
+finetune,beam (k=5),2180,A woman is painting a portrait of herself on a wall.
+finetune,beam (k=5),2197,A group of girls are playing soccer in a soccer field.
+finetune,beam (k=5),2260,A man in a white shirt and black pants cooking in a kitchen.
+finetune,beam (k=5),2265,A man in a blue shirt and blue shorts jumps into the water.
+finetune,beam (k=5),2319,A group of people are sitting on a sidewalk in front of a bakery.
+finetune,beam (k=5),2330,A group of people are sitting in a park.
+finetune,beam (k=5),2410,A woman in a red dress is cooking a cup of coffee in a kitchen.
+finetune,beam (k=5),2412,A little boy and a little girl play in the grass.
+finetune,"nucleus (p=0.9, T=0.7)",25,A man with a white hat and a black cap is wearing glasses.
+finetune,"nucleus (p=0.9, T=0.7)",34,A dog is running through a grassy field.
+finetune,"nucleus (p=0.9, T=0.7)",51,A martial arts instructor is performing a martial arts demonstration.
+finetune,"nucleus (p=0.9, T=0.7)",89,A group of skiers and snowboarders are hiking in a snow covered area.
+finetune,"nucleus (p=0.9, T=0.7)",97,A man climbs a ladder onto a scaffolding in front of a building.
+finetune,"nucleus (p=0.9, T=0.7)",124,A man and woman sitting at a fountain.
+finetune,"nucleus (p=0.9, T=0.7)",133,Two men in green jackets are working on a roof.
+finetune,"nucleus (p=0.9, T=0.7)",134,Two boys are fighting with a ball.
+finetune,"nucleus (p=0.9, T=0.7)",137,A construction worker is climbing up a ladder in a construction site.
+finetune,"nucleus (p=0.9, T=0.7)",199,A woman and a man sit on a bench.
+finetune,"nucleus (p=0.9, T=0.7)",219,A little boy smiles while holding a baby.
+finetune,"nucleus (p=0.9, T=0.7)",222,A group of men is setting up a diving machine.
+finetune,"nucleus (p=0.9, T=0.7)",228,A woman is eating with a butcher.
+finetune,"nucleus (p=0.9, T=0.7)",246,A man in a white shirt with a blue shirt is doing an old fashioned frying pan in the kitchen.
+finetune,"nucleus (p=0.9, T=0.7)",259,Three people are climbing a steep hill.
+finetune,"nucleus (p=0.9, T=0.7)",279,A girl in a pink jumpsuit is holding a ball while holding on to a rope.
+finetune,"nucleus (p=0.9, T=0.7)",304,A man and woman in a blue shirt and white shorts are drinking a blue bottle.
+finetune,"nucleus (p=0.9, T=0.7)",318,A woman and a man stand outside.
+finetune,"nucleus (p=0.9, T=0.7)",340,A man is climbing a mountain.
+finetune,"nucleus (p=0.9, T=0.7)",395,People sit at a restaurant.
+finetune,"nucleus (p=0.9, T=0.7)",434,Five people stand outside the front door of a house with a fire.
+finetune,"nucleus (p=0.9, T=0.7)",472,A woman in a blue shirt is swinging a broom.
+finetune,"nucleus (p=0.9, T=0.7)",487,A woman in a red jumpsuit is jumping from a floating object.
+finetune,"nucleus (p=0.9, T=0.7)",520,A guy is playing at a bar with a man.
+finetune,"nucleus (p=0.9, T=0.7)",539,A woman in a white shirt holds a blue flame that is visible from behind her.
+finetune,"nucleus (p=0.9, T=0.7)",565,A little girl is using a sewing machine to create a beautiful little doll.
+finetune,"nucleus (p=0.9, T=0.7)",615,A man with a hat is standing in a snow covered field.
+finetune,"nucleus (p=0.9, T=0.7)",654,Four children and a younger adult sit on a bed.
+finetune,"nucleus (p=0.9, T=0.7)",661,A woman dressed in a black robe is singing in front of a large wooden altar.
+finetune,"nucleus (p=0.9, T=0.7)",670,Two men in black pull out their belts and matchsticks.
+finetune,"nucleus (p=0.9, T=0.7)",734,"Three men in a gray T-shirt, white shorts, and a black shirt are riding a raft."
+finetune,"nucleus (p=0.9, T=0.7)",748,Two young girls and a boy sit in the park.
+finetune,"nucleus (p=0.9, T=0.7)",754,A child with a blue shirt is floating in the water.
+finetune,"nucleus (p=0.9, T=0.7)",760,A man and a woman are sitting on a bench with food.
+finetune,"nucleus (p=0.9, T=0.7)",828,A man and woman are sitting on a beach and a woman is jumping off a floating bridge.
+finetune,"nucleus (p=0.9, T=0.7)",856,Two men in white clothing and a black butcher shop are working together.
+finetune,"nucleus (p=0.9, T=0.7)",887,A woman is playing a guitar.
+finetune,"nucleus (p=0.9, T=0.7)",906,A man with a badge and a badge of protection is sitting on a bench in a park.
+finetune,"nucleus (p=0.9, T=0.7)",917,A young man cooks a crab.
+finetune,"nucleus (p=0.9, T=0.7)",972,A man standing on a ledge overlooking a lake.
+finetune,"nucleus (p=0.9, T=0.7)",973,A woman in a white bikini is sitting in a small boat with a green bikini.
+finetune,"nucleus (p=0.9, T=0.7)",1023,A man and woman are talking to a man in a red shirt.
+finetune,"nucleus (p=0.9, T=0.7)",1030,A man and woman are sitting in a subway car.
+finetune,"nucleus (p=0.9, T=0.7)",1044,A man is sitting on a tree in a stream.
+finetune,"nucleus (p=0.9, T=0.7)",1072,A man in a red shirt and jeans is working at a burger stand.
+finetune,"nucleus (p=0.9, T=0.7)",1117,Two men in yellow shirts and white shorts jump into the water.
+finetune,"nucleus (p=0.9, T=0.7)",1196,A little girl is stirring a little cake.
+finetune,"nucleus (p=0.9, T=0.7)",1202,A young boy in a green shirt is sitting on a tree.
+finetune,"nucleus (p=0.9, T=0.7)",1206,A man grilling a steak.
+finetune,"nucleus (p=0.9, T=0.7)",1284,Man in a yellow shirt and jeans is playing with a baseball bat.
+finetune,"nucleus (p=0.9, T=0.7)",1305,Three men are sitting on a subway in a crowded area.
+finetune,"nucleus (p=0.9, T=0.7)",1306,A man in a blue shirt is doing something underwater.
+finetune,"nucleus (p=0.9, T=0.7)",1310,A group of people on a bus are surrounded by the sound of people in a crowd.
+finetune,"nucleus (p=0.9, T=0.7)",1343,A man jumps into a river with a water bottle.
+finetune,"nucleus (p=0.9, T=0.7)",1358,A girl in a blue shirt and jeans is walking down the street.
+finetune,"nucleus (p=0.9, T=0.7)",1390,A man in a red shirt is sitting on a white teepee while the other man watches.
+finetune,"nucleus (p=0.9, T=0.7)",1401,A man in a yellow shirt is riding a large scooter.
+finetune,"nucleus (p=0.9, T=0.7)",1417,"Two people are standing in front of a billboard with a sign that says ""A group of people are laughing."""
+finetune,"nucleus (p=0.9, T=0.7)",1480,"A man wearing a white shirt, blue shorts and a red shirt is standing next to a black man."
+finetune,"nucleus (p=0.9, T=0.7)",1576,People are standing on a large rocky beach.
+finetune,"nucleus (p=0.9, T=0.7)",1594,A group of people are in a park.
+finetune,"nucleus (p=0.9, T=0.7)",1610,Two young children sit on a table.
+finetune,"nucleus (p=0.9, T=0.7)",1646,A group of people walking along a beach.
+finetune,"nucleus (p=0.9, T=0.7)",1723,A man sits in the grass and is eating a bird.
+finetune,"nucleus (p=0.9, T=0.7)",1771,A child is jumping up on a wooden board while playing in the sand.
+finetune,"nucleus (p=0.9, T=0.7)",1821,A man in a white shirt is sitting in a circle with two women sitting next to him.
+finetune,"nucleus (p=0.9, T=0.7)",1833,A black and white dog stands on a grassy field with a green leash.
+finetune,"nucleus (p=0.9, T=0.7)",1895,"A woman in a skirt and a black shirt, with a necklace, is sewing."
+finetune,"nucleus (p=0.9, T=0.7)",1981,A man in a brown shirt and gray jeans is preparing a barbecue.
+finetune,"nucleus (p=0.9, T=0.7)",1983,Two female musicians playing a guitar and singing.
+finetune,"nucleus (p=0.9, T=0.7)",1984,A woman in a black dress and blue jeans plays a guitar.
+finetune,"nucleus (p=0.9, T=0.7)",1987,A young girl sitting in a green chair is climbing a small tree.
+finetune,"nucleus (p=0.9, T=0.7)",2044,A group of people are sitting at a beach.
+finetune,"nucleus (p=0.9, T=0.7)",2054,Two young men play with a toy.
+finetune,"nucleus (p=0.9, T=0.7)",2103,A young girl swimming in a pool.
+finetune,"nucleus (p=0.9, T=0.7)",2112,Two young children play on a grassy field.
+finetune,"nucleus (p=0.9, T=0.7)",2113,A woman and a man are talking in a park.
+finetune,"nucleus (p=0.9, T=0.7)",2124,A brown dog is playing with a black and white striped leash.
+finetune,"nucleus (p=0.9, T=0.7)",2130,Two men and one woman are standing on a rocky ledge near a log.
+finetune,"nucleus (p=0.9, T=0.7)",2131,Two women are kissing in a public park.
+finetune,"nucleus (p=0.9, T=0.7)",2139,A group of people in white shirts and black pants are sitting in a busy market selling vegetables.
+finetune,"nucleus (p=0.9, T=0.7)",2161,A black and white guy is blowing bubbles in a black and white bathroom.
+finetune,"nucleus (p=0.9, T=0.7)",2180,A woman painting an intricate brushwork on a wall.
+finetune,"nucleus (p=0.9, T=0.7)",2197,A group of women and a group of men are practicing a soccer game.
+finetune,"nucleus (p=0.9, T=0.7)",2260,A man in a red shirt and brown shorts is cooking a hamburger.
+finetune,"nucleus (p=0.9, T=0.7)",2265,A man in a blue shirt and blue shorts jumps up into the air.
+finetune,"nucleus (p=0.9, T=0.7)",2319,A man is selling something in a small storefront.
+finetune,"nucleus (p=0.9, T=0.7)",2330,A group of people are sitting outside at a park.
+finetune,"nucleus (p=0.9, T=0.7)",2410,A woman with a long hair and brown eyes is preparing a bowl of ice cream.
+finetune,"nucleus (p=0.9, T=0.7)",2412,A little boy in a white shirt and a red tank top is playing with a stuffed bird.
+finetune,"nucleus (p=0.9, T=1.0)",25,A man with a white face and gray hair with a gold plaid hat with it's top on.
+finetune,"nucleus (p=0.9, T=1.0)",34,A dog's leg is covered in grass
+finetune,"nucleus (p=0.9, T=1.0)",51,An average martial artist performs at a ceremony.
+finetune,"nucleus (p=0.9, T=1.0)",89,A group of three ski skiers are skiing down a snowy slope.
+finetune,"nucleus (p=0.9, T=1.0)",97,A man climbs a stair with his gear in hand.
+finetune,"nucleus (p=0.9, T=1.0)",124,A man and woman sitting at a fountain.
+finetune,"nucleus (p=0.9, T=1.0)",133,Two tent campers are on a ledge overlooking ice.
+finetune,"nucleus (p=0.9, T=1.0)",134,Two boys are fighting with a ball.
+finetune,"nucleus (p=0.9, T=1.0)",137,Workers standing on the sidewalk.
+finetune,"nucleus (p=0.9, T=1.0)",199,A woman and man sit down.
+finetune,"nucleus (p=0.9, T=1.0)",219,Two young children and a man with a big green T-shirt sit on a wooden platform in the grass.
+finetune,"nucleus (p=0.9, T=1.0)",222,Four men in blue shorts and hat are diving over to get a baseball as they toss to catch the ball.
+finetune,"nucleus (p=0.9, T=1.0)",228,An all-American baker selling a baked goods section of a bakery.
+finetune,"nucleus (p=0.9, T=1.0)",246,A man in an orange-blond suit is cooking.
+finetune,"nucleus (p=0.9, T=1.0)",259,Three people are standing on top of a huge rock.
+finetune,"nucleus (p=0.9, T=1.0)",279,A girl in blue jumpsuits and a boy in green jumpsuits.
+finetune,"nucleus (p=0.9, T=1.0)",304,A woman is making her way down a beach and another woman and child are looking on.
+finetune,"nucleus (p=0.9, T=1.0)",318,"A woman is standing with two bags and two cans, standing in a metal conveyor belt behind a brick building with a sign on the side showing a"
+finetune,"nucleus (p=0.9, T=1.0)",340,A man is rappelling down a hill.
+finetune,"nucleus (p=0.9, T=1.0)",395,The city center is packed with people in red dress.
+finetune,"nucleus (p=0.9, T=1.0)",434,Five people stand next to a group of people sitting in a tent.
+finetune,"nucleus (p=0.9, T=1.0)",472,Female cheering cheerleaders dance on the field.
+finetune,"nucleus (p=0.9, T=1.0)",487,A little girl is in her bikini jumping in the water while jumping off the main wall in a white bikini.
+finetune,"nucleus (p=0.9, T=1.0)",520,Man sitting on the edge of a table at a counter
+finetune,"nucleus (p=0.9, T=1.0)",539,A woman lights a wooden ring that you can pull with a pencil.
+finetune,"nucleus (p=0.9, T=1.0)",565,A blond woman is using a broom to brush away snow from a room.
+finetune,"nucleus (p=0.9, T=1.0)",615,A man with a hat looking out of a window.
+finetune,"nucleus (p=0.9, T=1.0)",654,Four children and a younger adult sit under a pot.
+finetune,"nucleus (p=0.9, T=1.0)",661,A woman sits on a bench and pipes an odes to a different woman.
+finetune,"nucleus (p=0.9, T=1.0)",670,An elderly man in a dark gray shirt and black pants is holding up a four-foot bowling ball against the body of a person in a black t
+finetune,"nucleus (p=0.9, T=1.0)",734,Three men in hoodies take turns riding through the woods to get near a large area.
+finetune,"nucleus (p=0.9, T=1.0)",748,"There are eight young girls, all wearing denim and tan, sitting in the bushes next to a flowerbed."
+finetune,"nucleus (p=0.9, T=1.0)",754,"A young child stands on a small beach, where the water is clear."
+finetune,"nucleus (p=0.9, T=1.0)",760,"Three men, a woman, and a girl sit in a wooded area looking at green trees."
+finetune,"nucleus (p=0.9, T=1.0)",828,Two men are standing on the beach.
+finetune,"nucleus (p=0.9, T=1.0)",856,Three people sell food under a blue stall.
+finetune,"nucleus (p=0.9, T=1.0)",887,An older woman is playing with a guitar.
+finetune,"nucleus (p=0.9, T=1.0)",906,"A man in his late 20s in an orange vest standing beside the camera, watching a man."
+finetune,"nucleus (p=0.9, T=1.0)",917,A young man is cooking in front of a glass and a pot of cooking spray.
+finetune,"nucleus (p=0.9, T=1.0)",972,A man jumps over a bridge to swim.
+finetune,"nucleus (p=0.9, T=1.0)",973,A girl and a boy look in an underwater water in the background.
+finetune,"nucleus (p=0.9, T=1.0)",1023,Two men standing at a train station looking down.
+finetune,"nucleus (p=0.9, T=1.0)",1030,Two men kissing on a flatbed.
+finetune,"nucleus (p=0.9, T=1.0)",1044,"A skinny black and white man carrying a large shovel is climbing up a wooden walkway into a green, lakebed."
+finetune,"nucleus (p=0.9, T=1.0)",1072,A man and a woman working in an equipment store.
+finetune,"nucleus (p=0.9, T=1.0)",1117,A man jumping on the beach while two women hold on to the beach.
+finetune,"nucleus (p=0.9, T=1.0)",1196,A little girl is cooking in a skillet.
+finetune,"nucleus (p=0.9, T=1.0)",1202,Two elderly women are setting up a tree under a log.
+finetune,"nucleus (p=0.9, T=1.0)",1206,A bearded man in his late twenties eats two hotdogs while smoking cigarettes.
+finetune,"nucleus (p=0.9, T=1.0)",1284,A man in a white tee shirt is holding his head in the air as a pond fills the shallow water.
+finetune,"nucleus (p=0.9, T=1.0)",1305,A group of people are waiting for some sort of order at a street light.
+finetune,"nucleus (p=0.9, T=1.0)",1306,Man jumping to catch a bucket with one hand on the way out of the water.
+finetune,"nucleus (p=0.9, T=1.0)",1310,People gather for the day's events.
+finetune,"nucleus (p=0.9, T=1.0)",1343,A man in a black shirt is descending a pitch black waterfall.
+finetune,"nucleus (p=0.9, T=1.0)",1358,A young woman is walking down the street in a city center mall.
+finetune,"nucleus (p=0.9, T=1.0)",1390,A man dressed in a blue polo shirt stands behind an outdoor area.
+finetune,"nucleus (p=0.9, T=1.0)",1401,People in an old boat in the middle of the ocean.
+finetune,"nucleus (p=0.9, T=1.0)",1417,"Three men, one wearing a red shirt and the other wearing a blue shirt, have a conversation on the phone."
+finetune,"nucleus (p=0.9, T=1.0)",1480,A crowd of people gathered around a white shirt and purple pants.
+finetune,"nucleus (p=0.9, T=1.0)",1576,Five men wearing big white slacks and red hats view a lake.
+finetune,"nucleus (p=0.9, T=1.0)",1594,A group of youths enjoy a while and a group of friends is at the dance.
+finetune,"nucleus (p=0.9, T=1.0)",1610,Three young boys play on a boardwalk outside the park.
+finetune,"nucleus (p=0.9, T=1.0)",1646,A group of people take a walk.
+finetune,"nucleus (p=0.9, T=1.0)",1723,A man in a dark t-shirt and white pants has his head resting on a fishing pole.
+finetune,"nucleus (p=0.9, T=1.0)",1771,A little boy in a blue baseball cap sits on a rock.
+finetune,"nucleus (p=0.9, T=1.0)",1821,A man walking on a mountain.
+finetune,"nucleus (p=0.9, T=1.0)",1833,A dog is running along a sand path.
+finetune,"nucleus (p=0.9, T=1.0)",1895,A beautiful and romantic woman dressed in brightly-coloured pink is standing outside of a small hut.
+finetune,"nucleus (p=0.9, T=1.0)",1981,A man and a woman stand in a frying pan.
+finetune,"nucleus (p=0.9, T=1.0)",1983,A woman in a blue shirt is playing the electric guitar with two people and a person next to her.
+finetune,"nucleus (p=0.9, T=1.0)",1984,A metal singer is playing an electric guitar.
+finetune,"nucleus (p=0.9, T=1.0)",1987,A young girl sitting in a tree and reading a book.
+finetune,"nucleus (p=0.9, T=1.0)",2044,Five men are sitting together on the beach.
+finetune,"nucleus (p=0.9, T=1.0)",2054,Two teens and a teenage boy are sitting in a dark alley.
+finetune,"nucleus (p=0.9, T=1.0)",2103,A young girl appears to swim with a red bikini around her head while two other girls pose.
+finetune,"nucleus (p=0.9, T=1.0)",2112,Two girls are playing and talking in the grass.
+finetune,"nucleus (p=0.9, T=1.0)",2113,A man in a white suit and red shirt has sex in an alleyway.
+finetune,"nucleus (p=0.9, T=1.0)",2124,A brown dog is scuttling on a grassy hill while brushing grass.
+finetune,"nucleus (p=0.9, T=1.0)",2130,"Two dogs wearing white jackets are jumping under a tall tall, swing-laden tree."
+finetune,"nucleus (p=0.9, T=1.0)",2131,A woman in a red top and blue shorts is on a coffee stand with her feet on the sidewalk.
+finetune,"nucleus (p=0.9, T=1.0)",2139,Two of the three boys sit on a white cart.
+finetune,"nucleus (p=0.9, T=1.0)",2161,A man is setting a fire in a small city with a group of people waiting for him outside.
+finetune,"nucleus (p=0.9, T=1.0)",2180,A woman holding an painting.
+finetune,"nucleus (p=0.9, T=1.0)",2197,A group of people perform in front of a field of women who are standing next to one another.
+finetune,"nucleus (p=0.9, T=1.0)",2260,A man is using a knife to cook.
+finetune,"nucleus (p=0.9, T=1.0)",2265,Man in red jumpsuit diving over a red bridge.
+finetune,"nucleus (p=0.9, T=1.0)",2319,Two men eating at a bus stop.
+finetune,"nucleus (p=0.9, T=1.0)",2330,Several groups of people gathered in a downtown park to watch a kilt-clad couple.
+finetune,"nucleus (p=0.9, T=1.0)",2410,A woman is looking through a bottle of wine.
+finetune,"nucleus (p=0.9, T=1.0)",2412,A young child plays with a brown mat.
+frozen,greedy,25,A man in a hat and sunglasses is holding a glass of beer.
+frozen,greedy,34,A dog running on a grassy field.
+frozen,greedy,51,A group of men in a black and white striped shirt and black shorts are sparring.
+frozen,greedy,89,Two people are riding a snowmobile.
+frozen,greedy,97,A man is standing on a scaffolding.
+frozen,greedy,124,A group of people are dancing in front of a large crowd.
+frozen,greedy,133,A group of people are climbing a wall.
+frozen,greedy,134,A boy is playing with a ball.
+frozen,greedy,137,A man is climbing a ladder.
+frozen,greedy,199,A woman is sitting on a bench in front of a man.
+frozen,greedy,219,A young man is smiling and holding a baby.
+frozen,greedy,222,A group of people are watching a group of people on a beach.
+frozen,greedy,228,A woman in a white dress stands in front of a large plate of food.
+frozen,greedy,246,A man in a black suit is talking to a woman in a black suit.
+frozen,greedy,259,A group of people climb up a steep hill.
+frozen,greedy,279,A woman in a wheelchair is holding a baby in a wheelchair.
+frozen,greedy,304,A man and a woman are drinking beer.
+frozen,greedy,318,A woman and a man are sitting in a restaurant.
+frozen,greedy,340,A man is climbing a steep hill.
+frozen,greedy,395,A woman and a man are walking along a street.
+frozen,greedy,434,A group of people are standing in front of a building.
+frozen,greedy,472,A woman in a blue dress is playing a game with a young boy.
+frozen,greedy,487,A woman jumps from a rope.
+frozen,greedy,520,A man in a black suit and a black shirt is sitting in a restaurant.
+frozen,greedy,539,A woman in a black hoodie and a black hoodie holds a camera.
+frozen,greedy,565,A woman in a pink dress is holding a baby.
+frozen,greedy,615,A man in a black suit is standing in the middle of a stream.
+frozen,greedy,654,Two young men and a woman sitting on a table.
+frozen,greedy,661,A woman in a dress and a man in a dress are dancing.
+frozen,greedy,670,A man in a red shirt and a black shirt is holding a black belt.
+frozen,greedy,734,A group of people riding bikes on a dirt road.
+frozen,greedy,748,A group of women are walking down the street.
+frozen,greedy,754,A young girl is swimming in the water.
+frozen,greedy,760,Two men are sitting in a restaurant.
+frozen,greedy,828,A man and a woman are swimming in the water.
+frozen,greedy,856,A man in a white shirt and a black shirt is eating a chicken.
+frozen,greedy,887,A woman in a black dress performs a musical instrument.
+frozen,greedy,906,A man in a black jacket and a black shirt is standing in front of a car.
+frozen,greedy,917,A man in a black suit is cooking a meal.
+frozen,greedy,972,A man is jumping a bridge.
+frozen,greedy,973,A woman in a blue bikini is swimming in a pool.
+frozen,greedy,1023,A man in a white shirt and a black shirt is holding a gun.
+frozen,greedy,1030,A woman and a man are sitting in a car.
+frozen,greedy,1044,A young woman is standing in the shade of a tree.
+frozen,greedy,1072,A man in a white shirt and jeans is sitting in a shop.
+frozen,greedy,1117,A man and a woman are jumping on a beach.
+frozen,greedy,1196,A young girl is cooking a meal.
+frozen,greedy,1202,A young man and a woman are standing in the grass.
+frozen,greedy,1206,A man in a white shirt and a black shirt is eating a sandwich.
+frozen,greedy,1284,A man in a green shirt and a white shirt is playing with a golf ball.
+frozen,greedy,1305,A man is walking down a street.
+frozen,greedy,1306,A man in a yellow shirt is holding a paddle.
+frozen,greedy,1310,A group of people are standing in front of a bus.
+frozen,greedy,1343,A man is jumping a rope into a watery pool.
+frozen,greedy,1358,A woman is walking down the street.
+frozen,greedy,1390,A man in a white shirt and a black shirt is sitting on a bench.
+frozen,greedy,1401,A man and a woman are on a beach.
+frozen,greedy,1417,A man in a black suit and a black shirt is sitting on a bench.
+frozen,greedy,1480,A man in a white shirt and a black shirt is dancing.
+frozen,greedy,1576,A group of people are walking along a beach.
+frozen,greedy,1594,A group of people are dancing in a circle.
+frozen,greedy,1610,A group of children playing with a toy.
+frozen,greedy,1646,A group of people walk along the beach.
+frozen,greedy,1723,A man sitting on a chair in a dark room.
+frozen,greedy,1771,A child is playing on a playground.
+frozen,greedy,1821,"A man in a wheelchair is holding a sign that reads ""I'm a cyclist."""
+frozen,greedy,1833,A brown dog is running through the grass.
+frozen,greedy,1895,A woman in a white dress is holding a flower.
+frozen,greedy,1981,A man in a black shirt and jeans is eating a meal.
+frozen,greedy,1983,A woman in a black dress is playing a guitar.
+frozen,greedy,1984,A young woman is playing a guitar.
+frozen,greedy,1987,A woman in a blue dress is holding a baby.
+frozen,greedy,2044,A group of people are sitting on a beach.
+frozen,greedy,2054,Two young men are playing with a toy box.
+frozen,greedy,2103,A young girl swimming in a pool.
+frozen,greedy,2112,A group of children are playing in the grass.
+frozen,greedy,2113,Two women are dancing in a crowd.
+frozen,greedy,2124,A dog is running through the grass.
+frozen,greedy,2130,A man and a woman are walking in the grass.
+frozen,greedy,2131,A woman and a man are walking down the street.
+frozen,greedy,2139,A man in a white shirt and a woman in a black shirt are riding a bicycle.
+frozen,greedy,2161,A man in a blue shirt and jeans is working on a piece of cardboard.
+frozen,greedy,2180,A woman in a blue dress is holding a pencil and a pencil-like object in her hand.
+frozen,greedy,2197,A group of girls playing soccer in a field.
+frozen,greedy,2260,A man is cooking a meal.
+frozen,greedy,2265,A man jumps into a watery watery boat.
+frozen,greedy,2319,A woman is sitting on a bench in front of a large sign.
+frozen,greedy,2330,A group of people are sitting on a bench in front of a large crowd.
+frozen,greedy,2410,A woman is eating a glass of wine.
+frozen,greedy,2412,A young boy is playing with a toy.

@@ -20,18 +20,42 @@ def evaluate_loss(model, split_data, batch_size=64):
     return tot_nll / tot_tok
 
 
+def checkpoint_state(model, trainable_only=False):
+    """state_dict, optionally restricted to parameters that require grad (+ all buffers)."""
+    sd = model.state_dict()
+    if not trainable_only:
+        return sd
+    keep = {n for n, p in model.named_parameters() if p.requires_grad}
+    return {k: v for k, v in sd.items() if k in keep}
+
+
+def load_checkpoint(model, path, map_location="cpu"):
+    """Loads full or trainable-only checkpoints; frozen weights come from the pretrained model."""
+    sd = torch.load(path, map_location=map_location)
+    missing, unexpected = model.load_state_dict(sd, strict=False)
+    trainable = {n for n, p in model.named_parameters() if p.requires_grad}
+    bad = [k for k in missing if k in trainable or not model.freeze_gpt2] + list(unexpected)
+    assert not bad, f"checkpoint mismatch: {bad[:5]}"
+    return model
+
+
 def train(model, train_data, val_data, *, epochs, batch_size, lr_mapper, lr_gpt2,
-          warmup_frac, ckpt_path, seed=42, log_every=10, log=print):
+          warmup_frac, ckpt_path, seed=42, log_every=10, log=print, trainable_only=False):
     """Trains `model`, keeps the checkpoint with the lowest val loss.
+
+    trainable_only=True stores only the trained tensors (for frozen-backbone models).
 
     Returns (epoch_log, step_log) as lists of dicts.
     """
     g = torch.Generator().manual_seed(seed)
     dl = DataLoader(CaptionPairs(train_data), batch_size=batch_size, shuffle=True, generator=g)
 
-    groups = [{"params": model.mapper.parameters(), "lr": lr_mapper}]
-    if not model.freeze_gpt2:
-        groups.append({"params": model.gpt.parameters(), "lr": lr_gpt2})
+    if hasattr(model, "param_groups"):              # Milestone 3 variants (LoRA, prefix tuning, cross-attention)
+        groups = model.param_groups(lr_mapper, lr_gpt2)
+    else:
+        groups = [{"params": model.mapper.parameters(), "lr": lr_mapper}]
+        if not model.freeze_gpt2:
+            groups.append({"params": model.gpt.parameters(), "lr": lr_gpt2})
     opt = torch.optim.AdamW(groups, weight_decay=0.01)
     total_steps = epochs * len(dl)
     sched = get_linear_schedule_with_warmup(opt, int(warmup_frac * total_steps), total_steps)
@@ -63,7 +87,7 @@ def train(model, train_data, val_data, *, epochs, batch_size, lr_mapper, lr_gpt2
         is_best = va < best_val
         if is_best:
             best_val = va
-            torch.save({k: v for k, v in model.state_dict().items()}, ckpt_path)
+            torch.save(checkpoint_state(model, trainable_only=trainable_only), ckpt_path)
         dt = time.time() - t0
         epoch_log.append({"epoch": ep, "train_loss": tr, "val_loss": va, "val_ppl": math.exp(va),
                           "lr_mapper": sched.get_last_lr()[0], "time_s": dt, "best": is_best})

@@ -6,6 +6,7 @@ IE 7615 Deep Learning for AI — Generative Project (Group 5).
 |---|---|---|
 | 1 — Dataset & image → embedding pipeline | done | [`01_baseline_pipeline.ipynb`](notebooks/01_baseline_pipeline.ipynb) |
 | 2 — CLIP + GPT-2 integration, baseline captions, decoding strategies | done | [`02_clip_gpt2_captioning.ipynb`](notebooks/02_clip_gpt2_captioning.ipynb) |
+| 3 — Evaluation, sensitivity analysis, fine-tuning strategies | done | [`03_evaluation.ipynb`](notebooks/03_evaluation.ipynb) |
 
 ## Milestone 1 — Baseline image → embedding pipeline
 
@@ -65,6 +66,38 @@ Best validation perplexity: finetune 15.7 (epoch 3), frozen 17.7 (epoch 2); both
 
 Outputs in [`results/milestone2/`](results/milestone2/): `training_log.txt`, `training_log_{finetune,frozen}.csv`, `step_log_*.csv`, `loss_curve.png`, `baseline_captions.{json,png}`, `decoding_metrics.csv`, `test_captions.csv`, `decoding_samples.json`, `nucleus_diversity.json`, `decoding_comparison.png`, `run_summary.json`.
 
+## Milestone 3 — Evaluation, sensitivity analysis and fine-tuning strategies
+
+[`notebooks/03_evaluation.ipynb`](notebooks/03_evaluation.ipynb) evaluates the Milestone 2 captioner and six new variants.
+
+| Step | What it does |
+|---|---|
+| Metrics | BLEU-1…4, ROUGE-L, CIDEr (`pycocoevalcap`), METEOR (NLTK, no Java needed); image–caption alignment with CLIPScore, RefCLIPScore and caption → image retrieval R@1/R@5 ([`src/metrics.py`](src/metrics.py)) |
+| Alignment analysis | CLIPScore distribution vs. human captions, per-image CIDEr vs. CLIPScore, best/worst-aligned images, template-phrase rate |
+| Decoding sensitivity (val) | temperature 0.2–1.5 (p = 0.9 and 1.0, 3 seeds), top-p 0.3–1.0, beam width 1–10, length penalty 0–2 |
+| Embedding injection | prefix k = 1 / 5 / 10 vs. cross-attention reading 10 mapped vectors or the 50 CLIP patch tokens ([`src/variants.py`](src/variants.py)) |
+| Fine-tuning strategies | full fine-tuning vs. frozen GPT-2 vs. LoRA (r = 8) vs. image-conditioned prefix tuning (per-layer key/value prefixes) |
+| Statistics | model comparisons on test with beam k = 5, 95% bootstrap CIs over images, paired ΔCIDEr vs. the Milestone 2 model |
+
+### Results (90 test images, beam k = 5)
+
+| model | trainable | BLEU-4 | METEOR | ROUGE-L | CIDEr | CLIPScore | R@1 % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| prefix k=10 · full FT (M2) | 155.9M | 16.5 | 37.3 | **43.9** | **42.1** | **0.696** | **43.3** |
+| prefix k=5 · full FT | 132.8M | **17.6** | 37.1 | 43.8 | 40.8 | 0.686 | 41.1 |
+| prefix k=1 · full FT | 124.9M | 13.4 | 33.2 | 40.3 | 26.6 | 0.577 | 13.3 |
+| cross-attn pooled · full FT | 184.3M | 12.1 | 32.9 | 38.8 | 22.7 | 0.591 | 15.6 |
+| cross-attn patch · full FT | 153.4M | 14.2 | **37.7** | 42.9 | 36.1 | 0.669 | 28.9 |
+| prefix k=10 · frozen GPT-2 (M2) | 31.5M | 15.4 | 35.5 | 42.6 | 36.1 | 0.662 | 40.0 |
+| prefix k=10 · LoRA | 32.6M | 15.7 | 35.2 | 41.7 | 36.6 | 0.671 | 35.6 |
+| prefix tuning | 45.6M | 15.7 | 35.8 | 42.2 | 35.7 | 0.651 | 28.9 |
+
+- Beam search is the best decoder for every model; temperature trades CIDEr for diversity almost linearly, and reaching human-level distinct-2 (T ≈ 1) halves CIDEr.
+- Prefix conditioning beats cross-attention at this data size; cross-attention needs the patch tokens to be competitive.
+- Full fine-tuning is best; LoRA / prefix tuning / frozen GPT-2 are 5.5–6.4 CIDEr behind (not significant on 90 images) with ~30% less GPU memory.
+
+Outputs in [`results/milestone3/`](results/milestone3/): tables `metrics_by_decoding.csv`, `model_decoding_grid.csv`, `injection_methods.csv`, `finetune_strategies.csv`, `sweep_{temperature,top_p,beam,length_penalty}.csv`, `per_image_scores.csv`, `template_phrases.csv`, `metric_correlation.csv`, `test_captions.csv`, `training_logs/`, `run_summary.json`; figures `metrics_by_decoding.png`, `alignment_{distribution,examples}.png`, `sweep_{temperature,beam}.png`, `quality_diversity.png`, `metric_correlation.png`, `injection_comparison.png`, `finetune_{comparison,efficiency}.png`, `training_curves.png`, `model_decoding_heatmap.png`, `model_samples.png`.
+
 ## Setup
 
 ```bash
@@ -80,6 +113,12 @@ pip install -r requirements.txt
 jupyter nbconvert --to notebook --execute --inplace notebooks/01_baseline_pipeline.ipynb
 cd notebooks && jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=3600 02_clip_gpt2_captioning.ipynb
 ```
+
+```bash
+cd notebooks && jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=10800 03_evaluation.ipynb
+```
+
+Milestone 3 trains the six new variants only if their checkpoints are missing (~40 min on an RTX 5060) and then evaluates all eight models (~20 min). It also writes `features/clip_patch_{split}.pt` (CLIP patch tokens, recomputed from `data/images/`). `M3_SMOKE_TEST=1` runs a 1-epoch / 16-image smoke test into `outputs_smoke/`.
 
 Milestone 2 needs the `features/` written by Milestone 1 and takes ~15 min on an RTX 5060 (both training runs + evaluation).
 
@@ -101,5 +140,8 @@ results/milestone1/                    test-run figure and JSON summaries
 notebooks/02_clip_gpt2_captioning.ipynb Milestone 2 notebook (with outputs)
 src/                                   model, training, decoding, metrics
 results/milestone2/                    training logs, captions, decoding metrics
+notebooks/03_evaluation.ipynb          Milestone 3 notebook (with outputs)
+src/variants.py                        LoRA, prefix tuning and cross-attention variants
+results/milestone3/                    metric tables, sweeps, comparisons and figures
 requirements.txt                       tested package versions
 ```

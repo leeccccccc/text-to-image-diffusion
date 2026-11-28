@@ -1,0 +1,114 @@
+
+===== prefix k=10 · LoRA =====
+epoch  0 | val loss 8.1676 | val ppl  3524.79  (before training)
+epoch  1 | train loss 3.7237 | val loss 2.9012 | val ppl  18.20 |  21.7s  *best
+epoch  2 | train loss 2.6052 | val loss 2.7934 | val ppl  16.34 |  21.0s  *best
+epoch  3 | train loss 2.3189 | val loss 2.7989 | val ppl  16.43 |  20.9s
+epoch  4 | train loss 2.0759 | val loss 2.8847 | val ppl  17.90 |  21.0s
+epoch  5 | train loss 1.8534 | val loss 2.9905 | val ppl  19.89 |  21.4s
+epoch  6 | train loss 1.6435 | val loss 3.0990 | val ppl  22.18 |  20.9s
+epoch  7 | train loss 1.4470 | val loss 3.3217 | val ppl  27.71 |  21.0s
+epoch  8 | train loss 1.2493 | val loss 3.5539 | val ppl  34.95 |  21.3s
+epoch  9 | train loss 1.0611 | val loss 3.7762 | val ppl  43.65 |  22.1s
+epoch 10 | train loss 0.8912 | val loss 4.0208 | val ppl  55.75 |  20.8s
+epoch 11 | train loss 0.7412 | val loss 4.2084 | val ppl  67.25 |  20.9s
+epoch 12 | train loss 0.6110 | val loss 4.3152 | val ppl  74.83 |  20.9s
+epoch 13 | train loss 0.5051 | val loss 4.4180 | val ppl  82.93 |  21.9s
+epoch 14 | train loss 0.4193 | val loss 4.4983 | val ppl  89.87 |  21.3s
+epoch 15 | train loss 0.3533 | val loss 4.5588 | val ppl  95.47 |  21.0s
+total training time: 320s
+
+===== prefix tuning =====
+epoch  0 | val loss 5.1162 | val ppl   166.70  (before training)
+epoch  1 | train loss 3.6024 | val loss 3.1146 | val ppl  22.52 |  17.3s  *best
+epoch  2 | train loss 2.8673 | val loss 2.9503 | val ppl  19.11 |  17.0s  *best
+epoch  3 | train loss 2.6659 | val loss 2.8715 | val ppl  17.66 |  18.1s  *best
+epoch  4 | train loss 2.5212 | val loss 2.8425 | val ppl  17.16 |  17.5s  *best
+epoch  5 | train loss 2.3949 | val loss 2.8588 | val ppl  17.44 |  17.3s
+epoch  6 | train loss 2.2752 | val loss 2.8957 | val ppl  18.10 |  17.6s
+epoch  7 | train loss 2.1548 | val loss 2.9542 | val ppl  19.19 |  17.3s
+epoch  8 | train loss 2.0340 | val loss 3.0047 | val ppl  20.18 |  17.8s
+epoch  9 | train loss 1.9104 | val loss 3.0677 | val ppl  21.49 |  17.9s
+epoch 10 | train loss 1.7982 | val loss 3.1718 | val ppl  23.85 |  17.5s
+epoch 11 | train loss 1.6936 | val loss 3.2695 | val ppl  26.30 |  17.7s
+epoch 12 | train loss 1.6037 | val loss 3.3529 | val ppl  28.58 |  17.7s
+epoch 13 | train loss 1.5203 | val loss 3.4452 | val ppl  31.35 |  17.7s
+epoch 14 | train loss 1.4521 | val loss 3.5286 | val ppl  34.08 |  17.6s
+epoch 15 | train loss 1.3973 | val loss 3.5864 | val ppl  36.10 |  17.3s
+total training time: 264s
+
+===== prefix k=1 · full FT =====
+epoch  0 | val loss 4.7625 | val ppl   117.04  (before training)
+epoch  1 | train loss 3.8168 | val loss 3.1558 | val ppl  23.47 |  23.2s  *best
+epoch  2 | train loss 3.0223 | val loss 3.0276 | val ppl  20.65 |  23.2s  *best
+epoch  3 | train loss 2.8362 | val loss 2.9812 | val ppl  19.71 |  23.7s  *best
+epoch  4 | train loss 2.7133 | val loss 2.9496 | val ppl  19.10 |  22.5s  *best
+epoch  5 | train loss 2.6114 | val loss 2.9265 | val ppl  18.66 |  23.4s  *best
+epoch  6 | train loss 2.5310 | val loss 2.9187 | val ppl  18.52 |  22.6s  *best
+epoch  7 | train loss 2.4623 | val loss 2.9099 | val ppl  18.36 |  22.9s  *best
+epoch  8 | train loss 2.4046 | val loss 2.9125 | val ppl  18.40 |  23.0s
+epoch  9 | train loss 2.3501 | val loss 2.9143 | val ppl  18.44 |  24.6s
+epoch 10 | train loss 2.3088 | val loss 2.9246 | val ppl  18.63 |  23.1s
+epoch 11 | train loss 2.2765 | val loss 2.9261 | val ppl  18.65 |  23.5s
+epoch 12 | train loss 2.2432 | val loss 2.9327 | val ppl  18.78 |  24.8s
+epoch 13 | train loss 2.2236 | val loss 2.9322 | val ppl  18.77 |  23.4s
+epoch 14 | train loss 2.1987 | val loss 2.9360 | val ppl  18.84 |  23.9s
+epoch 15 | train loss 2.1870 | val loss 2.9383 | val ppl  18.88 |  22.9s
+total training time: 351s
+
+===== prefix k=5 · full FT =====
+epoch  0 | val loss 7.8151 | val ppl  2477.82  (before training)
+epoch  1 | train loss 3.8421 | val loss 3.0104 | val ppl  20.29 |  26.1s  *best
+epoch  2 | train loss 2.7912 | val loss 2.8073 | val ppl  16.57 |  26.2s  *best
+epoch  3 | train loss 2.5345 | val loss 2.7667 | val ppl  15.91 |  25.5s  *best
+epoch  4 | train loss 2.3779 | val loss 2.7620 | val ppl  15.83 |  25.0s  *best
+epoch  5 | train loss 2.2662 | val loss 2.7832 | val ppl  16.17 |  23.6s
+epoch  6 | train loss 2.1685 | val loss 2.8166 | val ppl  16.72 |  23.7s
+epoch  7 | train loss 2.0813 | val loss 2.8584 | val ppl  17.43 |  23.9s
+epoch  8 | train loss 2.0120 | val loss 2.8743 | val ppl  17.71 |  23.8s
+epoch  9 | train loss 1.9465 | val loss 2.8989 | val ppl  18.15 |  24.0s
+epoch 10 | train loss 1.8895 | val loss 2.9283 | val ppl  18.70 |  23.7s
+epoch 11 | train loss 1.8352 | val loss 2.9704 | val ppl  19.50 |  23.8s
+epoch 12 | train loss 1.7964 | val loss 2.9792 | val ppl  19.67 |  24.5s
+epoch 13 | train loss 1.7640 | val loss 3.0152 | val ppl  20.39 |  24.9s
+epoch 14 | train loss 1.7337 | val loss 3.0303 | val ppl  20.70 |  24.8s
+epoch 15 | train loss 1.7168 | val loss 3.0353 | val ppl  20.81 |  25.2s
+total training time: 370s
+
+===== cross-attn pooled · full FT =====
+epoch  0 | val loss 4.4160 | val ppl    82.76  (before training)
+epoch  1 | train loss 3.5889 | val loss 3.1043 | val ppl  22.29 |  29.7s  *best
+epoch  2 | train loss 2.9911 | val loss 2.9864 | val ppl  19.81 |  35.9s  *best
+epoch  3 | train loss 2.7641 | val loss 2.9227 | val ppl  18.59 |  42.1s  *best
+epoch  4 | train loss 2.5868 | val loss 2.8960 | val ppl  18.10 |  36.0s  *best
+epoch  5 | train loss 2.4425 | val loss 2.8819 | val ppl  17.85 |  39.9s  *best
+epoch  6 | train loss 2.3432 | val loss 2.8832 | val ppl  17.87 |  37.3s
+epoch  7 | train loss 2.2537 | val loss 2.9066 | val ppl  18.29 |  39.5s
+epoch  8 | train loss 2.1702 | val loss 2.9184 | val ppl  18.51 |  40.8s
+epoch  9 | train loss 2.0941 | val loss 2.9385 | val ppl  18.89 |  40.8s
+epoch 10 | train loss 2.0218 | val loss 2.9705 | val ppl  19.50 |  41.5s
+epoch 11 | train loss 1.9668 | val loss 2.9975 | val ppl  20.04 |  38.3s
+epoch 12 | train loss 1.9058 | val loss 3.0367 | val ppl  20.84 |  39.7s
+epoch 13 | train loss 1.8555 | val loss 3.0445 | val ppl  21.00 |  41.6s
+epoch 14 | train loss 1.8134 | val loss 3.0662 | val ppl  21.46 |  41.9s
+epoch 15 | train loss 1.7804 | val loss 3.0851 | val ppl  21.87 |  41.1s
+total training time: 587s
+
+===== cross-attn patch · full FT =====
+epoch  0 | val loss 4.4079 | val ppl    82.10  (before training)
+epoch  1 | train loss 3.4500 | val loss 3.0629 | val ppl  21.39 |  29.7s  *best
+epoch  2 | train loss 2.8842 | val loss 2.8818 | val ppl  17.85 |  29.9s  *best
+epoch  3 | train loss 2.5439 | val loss 2.8252 | val ppl  16.86 |  29.4s  *best
+epoch  4 | train loss 2.2530 | val loss 2.8321 | val ppl  16.98 |  29.1s
+epoch  5 | train loss 2.0075 | val loss 2.8980 | val ppl  18.14 |  29.0s
+epoch  6 | train loss 1.7905 | val loss 2.9944 | val ppl  19.97 |  28.7s
+epoch  7 | train loss 1.5844 | val loss 3.0708 | val ppl  21.56 |  29.0s
+epoch  8 | train loss 1.4126 | val loss 3.1435 | val ppl  23.18 |  29.0s
+epoch  9 | train loss 1.2550 | val loss 3.2901 | val ppl  26.85 |  29.1s
+epoch 10 | train loss 1.1214 | val loss 3.4247 | val ppl  30.71 |  28.8s
+epoch 11 | train loss 1.0050 | val loss 3.5054 | val ppl  33.30 |  29.0s
+epoch 12 | train loss 0.9034 | val loss 3.6380 | val ppl  38.02 |  29.0s
+epoch 13 | train loss 0.8222 | val loss 3.7203 | val ppl  41.28 |  29.5s
+epoch 14 | train loss 0.7585 | val loss 3.8011 | val ppl  44.75 |  28.7s
+epoch 15 | train loss 0.7081 | val loss 3.8738 | val ppl  48.12 |  29.2s
+total training time: 438s

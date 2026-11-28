@@ -1,0 +1,137 @@
+{
+  "recipe": {
+    "clip_model": "openai/clip-vit-base-patch32",
+    "gpt2": "gpt2",
+    "prefix_len": 10,
+    "max_caption_tokens": 40,
+    "epochs": 15,
+    "batch_size": 32,
+    "lr_mapper": 0.0002,
+    "lr_gpt2": 2e-05,
+    "warmup_frac": 0.1,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "seed": 42
+  },
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "lr_adapter": 0.0005
+  },
+  "decoding_for_model_comparison": "beam (k=5)",
+  "data": {
+    "train": {
+      "images": 720,
+      "pairs": 3600
+    },
+    "val": {
+      "images": 90,
+      "pairs": 450
+    },
+    "test": {
+      "images": 90,
+      "pairs": 450
+    }
+  },
+  "models": {
+    "prefix k=10 \u00b7 full FT": {
+      "total_params": 155908608,
+      "trainable_params": 155908608,
+      "best_epoch": 3,
+      "best_val_loss": 2.7543805217056825,
+      "best_val_ppl": 15.711305075078554,
+      "train_time_min": 7.564955389499664,
+      "sec_per_epoch": 30.259821557998656,
+      "ms_per_step": 227.30158964792886,
+      "peak_mem_GB": 4.823159694671631
+    },
+    "prefix k=10 \u00b7 frozen GPT-2": {
+      "total_params": 155908608,
+      "trainable_params": 31468800,
+      "best_epoch": 2,
+      "best_val_loss": 2.8711540825933004,
+      "best_val_ppl": 17.657384525489935,
+      "train_time_min": 4.766672444343567,
+      "sec_per_epoch": 19.06668977737427,
+      "ms_per_step": 151.22512181599933,
+      "peak_mem_GB": 3.046457290649414
+    },
+    "prefix k=10 \u00b7 LoRA": {
+      "total_params": 157088256,
+      "trainable_params": 32648448,
+      "best_epoch": 2,
+      "best_val_loss": 2.793388520384864,
+      "best_val_ppl": 16.336281944845314,
+      "train_time_min": 5.299113448460897,
+      "sec_per_epoch": 21.196453793843588,
+      "ms_per_step": 174.1287072499593,
+      "peak_mem_GB": 3.393399238586426
+    },
+    "prefix tuning": {
+      "total_params": 170082816,
+      "trainable_params": 45643008,
+      "best_epoch": 4,
+      "best_val_loss": 2.8425082353550755,
+      "best_val_ppl": 17.158749790171537,
+      "train_time_min": 4.3893745342890425,
+      "sec_per_epoch": 17.55749813715617,
+      "ms_per_step": 140.77266057332358,
+      "peak_mem_GB": 3.0157132148742676
+    },
+    "prefix k=1 \u00b7 full FT": {
+      "total_params": 124932480,
+      "trainable_params": 124932480,
+      "best_epoch": 7,
+      "best_val_loss": 2.9099246830562895,
+      "best_val_ppl": 18.355416041118012,
+      "train_time_min": 5.84298304716746,
+      "sec_per_epoch": 23.37193218866984,
+      "ms_per_step": 183.43160152435303,
+      "peak_mem_GB": 4.033103942871094
+    },
+    "prefix k=5 \u00b7 full FT": {
+      "total_params": 132801408,
+      "trainable_params": 132801408,
+      "best_epoch": 4,
+      "best_val_loss": 2.7619500397606718,
+      "best_val_ppl": 15.830683330434667,
+      "train_time_min": 6.144346110026041,
+      "sec_per_epoch": 24.577384440104165,
+      "ms_per_step": 195.3479846318563,
+      "peak_mem_GB": 4.278308868408203
+    },
+    "cross-attn pooled \u00b7 full FT": {
+      "total_params": 184275456,
+      "trainable_params": 184275456,
+      "best_epoch": 5,
+      "best_val_loss": 2.8819094080204586,
+      "best_val_ppl": 17.848320390364414,
+      "train_time_min": 9.768442018826802,
+      "sec_per_epoch": 39.07376807530721,
+      "ms_per_step": 218.57203642527261,
+      "peak_mem_GB": 5.15020227432251
+    },
+    "cross-attn patch \u00b7 full FT": {
+      "total_params": 153398784,
+      "trainable_params": 153398784,
+      "best_epoch": 3,
+      "best_val_loss": 2.8251958344823165,
+      "best_val_ppl": 16.864247263861124,
+      "train_time_min": 7.2861606001853945,
+      "sec_per_epoch": 29.144642400741578,
+      "ms_per_step": 241.13048712412515,
+      "peak_mem_GB": 4.7723517417907715
+    }
+  },
+  "best_decoding_val": {
+    "beam_size_by_CIDEr": 8,
+    "temperature_by_CIDEr_p0.9": 0.2
+  },
+  "versions": {
+    "python": "3.13.7",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.23.0"
+  },
+  "device": "NVIDIA GeForce RTX 5060",
+  "smoke_test": false
+}

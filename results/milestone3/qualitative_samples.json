@@ -1,0 +1,134 @@
+[
+  {
+    "image_id": "25",
+    "filename": "1007129816.jpg",
+    "reference": "The man with pierced ears is wearing glasses and an orange hat.",
+    "captions": {
+      "prefix k=10 · full FT": "A balding man with glasses and a hat is looking at a computer.",
+      "prefix k=10 · frozen GPT-2": "A man in a hat and sunglasses is holding a glass of beer.",
+      "prefix k=10 · LoRA": "A man in a blue shirt and sunglasses is sitting in front of a computer.",
+      "prefix tuning": "A man with glasses is sitting on a chair.",
+      "prefix k=1 · full FT": "A man in a white shirt is sitting on a bench.",
+      "prefix k=5 · full FT": "A balding man wearing glasses is sitting on a chair.",
+      "cross-attn pooled · full FT": "A man in a white shirt and black pants is sitting on a bench.",
+      "cross-attn patch · full FT": "A man in a white shirt and blue jeans is sitting in a chair with a microphone in his hand."
+    },
+    "decoding_full_ft": {
+      "greedy": "A man in a hat and glasses is holding a paper.",
+      "beam (k=3)": "A balding man with glasses and a hat is sitting on a chair.",
+      "beam (k=5)": "A balding man with glasses and a hat is looking at a computer.",
+      "nucleus (p=0.9, T=0.7)": "A man with a white hat and a black cap is wearing glasses.",
+      "nucleus (p=0.9, T=1.0)": "A man with a white face and gray hair with a gold plaid hat with it's top on."
+    }
+  },
+  {
+    "image_id": "318",
+    "filename": "110671448.jpg",
+    "reference": "A woman standing with 3 other people in a store with two tables, some shelves with coffee and tea for sale, and a refrigerated drink case.",
+    "captions": {
+      "prefix k=10 · full FT": "A woman and a man are sitting in a cafe.",
+      "prefix k=10 · frozen GPT-2": "A woman and a man sit on a table.",
+      "prefix k=10 · LoRA": "A woman in a red shirt and a man in a blue shirt are sitting in a restaurant.",
+      "prefix tuning": "A woman in a white t-shirt and a man in a black t-shirt are sitting at a table.",
+      "prefix k=1 · full FT": "A group of people are sitting in a restaurant.",
+      "prefix k=5 · full FT": "A woman and a man are sitting in a store.",
+      "cross-attn pooled · full FT": "A man and a woman are sitting in a restaurant.",
+      "cross-attn patch · full FT": "A woman and a man are sitting in a restaurant."
+    },
+    "decoding_full_ft": {
+      "greedy": "A woman in a blue shirt and jeans is sitting at a counter with a bottle of beer.",
+      "beam (k=3)": "A woman and a man are sitting in a cafe.",
+      "beam (k=5)": "A woman and a man are sitting in a cafe.",
+      "nucleus (p=0.9, T=0.7)": "A woman and a man stand outside.",
+      "nucleus (p=0.9, T=1.0)": "A woman is standing with two bags and two cans, standing in a metal conveyor belt behind a brick building with a sign on the side showing a"
+    }
+  },
+  {
+    "image_id": "856",
+    "filename": "1287704027.jpg",
+    "reference": "A woman wearing a short-sleeved striped shirt and carrying a green shopping bag examines fish in an open air market while a vendor in a white apron over a gray t-shirt hands her an empty plastic bag.",
+    "captions": {
+      "prefix k=10 · full FT": "A man in a white shirt and blue jeans is chopping fish.",
+      "prefix k=10 · frozen GPT-2": "A man and a woman are eating at a restaurant.",
+      "prefix k=10 · LoRA": "A man in a white shirt and a woman in a black shirt are eating.",
+      "prefix tuning": "A man and a woman are working in a kitchen.",
+      "prefix k=1 · full FT": "A man in a white shirt is sitting on a bench and reading a book.",
+      "prefix k=5 · full FT": "A man and a woman are preparing food.",
+      "cross-attn pooled · full FT": "A man in a white shirt and blue jeans is cooking vegetables in a kitchen.",
+      "cross-attn patch · full FT": "A man in a white shirt and blue jeans is working on a chicken stand."
+    },
+    "decoding_full_ft": {
+      "greedy": "A man in a white shirt and black pants is preparing a meal.",
+      "beam (k=3)": "A man in a white shirt and a black shirt is preparing fish.",
+      "beam (k=5)": "A man in a white shirt and blue jeans is chopping fish.",
+      "nucleus (p=0.9, T=0.7)": "Two men in white clothing and a black butcher shop are working together.",
+      "nucleus (p=0.9, T=1.0)": "Three people sell food under a blue stall."
+    }
+  },
+  {
+    "image_id": "1343",
+    "filename": "1404832008.jpg",
+    "reference": "A man wearing bathing trunks is parasailing in the water.",
+    "captions": {
+      "prefix k=10 · full FT": "A man in a white shirt and blue shorts is jumping into a pool.",
+      "prefix k=10 · frozen GPT-2": "A man jumps out of a boat in the water.",
+      "prefix k=10 · LoRA": "A man jumps into a boat.",
+      "prefix tuning": "A man is swimming in a pool.",
+      "prefix k=1 · full FT": "A man in a blue shirt and blue shorts is climbing a rock wall.",
+      "prefix k=5 · full FT": "A man in a white shirt is jumping into a pool.",
+      "cross-attn pooled · full FT": "A man in a blue shirt is climbing a rock.",
+      "cross-attn patch · full FT": "A man in a blue shirt and blue shorts is swimming in the water."
+    },
+    "decoding_full_ft": {
+      "greedy": "A man in a blue shirt and blue shorts is jumping into a pool.",
+      "beam (k=3)": "A man in a white shirt and blue shorts is jumping into a pool.",
+      "beam (k=5)": "A man in a white shirt and blue shorts is jumping into a pool.",
+      "nucleus (p=0.9, T=0.7)": "A man jumps into a river with a water bottle.",
+      "nucleus (p=0.9, T=1.0)": "A man in a black shirt is descending a pitch black waterfall."
+    }
+  },
+  {
+    "image_id": "1987",
+    "filename": "157955034.jpg",
+    "reference": "A woman in a green dress sitting in a broken green and yellow chair.",
+    "captions": {
+      "prefix k=10 · full FT": "A young girl is sitting on a rock.",
+      "prefix k=10 · frozen GPT-2": "A young woman is sitting on a bench in the shade of a tree.",
+      "prefix k=10 · LoRA": "A young girl in a red shirt and blue jeans is sitting on a wooden bench.",
+      "prefix tuning": "A woman in a blue shirt and blue shorts is sitting on a bench.",
+      "prefix k=1 · full FT": "A little girl in a pink dress is playing with a toy in a grassy field.",
+      "prefix k=5 · full FT": "A young girl is sitting on a bench.",
+      "cross-attn pooled · full FT": "A woman in a blue shirt and blue jeans is sitting on a bench.",
+      "cross-attn patch · full FT": "A young girl is sitting on a bench."
+    },
+    "decoding_full_ft": {
+      "greedy": "A young girl in a blue dress is sitting on a rock.",
+      "beam (k=3)": "A young girl is sitting on a rock.",
+      "beam (k=5)": "A young girl is sitting on a rock.",
+      "nucleus (p=0.9, T=0.7)": "A young girl sitting in a green chair is climbing a small tree.",
+      "nucleus (p=0.9, T=1.0)": "A young girl sitting in a tree and reading a book."
+    }
+  },
+  {
+    "image_id": "2412",
+    "filename": "179828434.jpg",
+    "reference": "A little boy is wearing a blue and white shirt while holding a toy animal that is either a crocodile or an alligator.",
+    "captions": {
+      "prefix k=10 · full FT": "A little boy and a little girl play in the grass.",
+      "prefix k=10 · frozen GPT-2": "A young boy is playing with a toy.",
+      "prefix k=10 · LoRA": "A young boy in a red shirt and a white shirt is playing with a toy.",
+      "prefix tuning": "A young boy in a blue shirt and a white shirt is smiling.",
+      "prefix k=1 · full FT": "A little boy is playing with a toy.",
+      "prefix k=5 · full FT": "A little boy is playing with a toy.",
+      "cross-attn pooled · full FT": "A little girl is playing with a toy.",
+      "cross-attn patch · full FT": "A little boy is playing with a toy."
+    },
+    "decoding_full_ft": {
+      "greedy": "A little boy in a white shirt and a white shirt is playing with a toy.",
+      "beam (k=3)": "A little boy is playing with a toy.",
+      "beam (k=5)": "A little boy and a little girl play in the grass.",
+      "nucleus (p=0.9, T=0.7)": "A little boy in a white shirt and a red tank top is playing with a stuffed bird.",
+      "nucleus (p=0.9, T=1.0)": "A young child plays with a brown mat."
+    }
+  }
+]

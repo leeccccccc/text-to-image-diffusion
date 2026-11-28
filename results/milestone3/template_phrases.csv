@@ -1,0 +1,10 @@
+model,template_%
+prefix k=1 · full FT,54.44444444444444
+prefix k=5 · full FT,35.55555555555556
+prefix k=10 · full FT,36.666666666666664
+cross-attn pooled · full FT,64.44444444444444
+cross-attn patch · full FT,54.44444444444444
+prefix k=10 · frozen GPT-2,5.555555555555555
+prefix k=10 · LoRA,44.44444444444444
+prefix tuning,44.44444444444444
+human reference #1,5.555555555555555
